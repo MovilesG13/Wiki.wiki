@@ -1,10 +1,43 @@
 # 1. Description of the problems and the proposed solution 
 
 ### Problem Description
-Many users face difficulties in managing their personal finances because they do not have clear visibility of their daily expenses and progress toward financial goals. This lack of awareness often leads to overspending, missed saving opportunities, and financial stress. When they have a saving goal they usually give up when they can't see the progress or when they overspend. 
+
+Many users face difficulties in managing their personal finances because they do not have clear visibility of their daily expenses and progress toward financial goals. This lack of awareness often leads to overspending, missed saving opportunities, and financial stress. When they have a saving goal, they usually give up when they can't see the progress or when they overspend.
+
+During our interviews with potential users, we discovered that these challenges are widespread, especially among students and young professionals who are managing their own money for the first time. Several participants shared that they often run out of money before the end of the month, mainly because they underestimate the impact of small daily expenses such as snacks, coffee, or transport. Others mentioned that they tried using spreadsheets or existing finance apps, but abandoned them quickly because they were too complex or not adapted to their personal needs.
+
+When we did the interviews, we noticed some of the most frequent problems out users have are: 
+
+- Lack of tools to track expenses 
+- Difficulty logging expenses 
+- Lack of awareness of small daily expenses 
+- Financial stress and lack of control
+
+Some of the pain points identified were: 
+
+- Tools like excel and notes are not efficient and hard to keep on the long term 
+- Tried other apps but had too many features
+- No way to "see" the progress towards saving goal
+
+The noticed that the some of the things that user wanted in a finance app were: 
+
+- An easy way to track expenses and income 
+- A clear way to see progress made toward their saving goal 
+- The ability to divide expenses and purchases into categories defined by them. 
+- A tool to compare spending habits monthly 
+
 
 ### Proposed Solution
-We propose a mobile app that helps users track their expenses and monitor their savings goals in a simple and interactive way. By collecting and analyzing personal financial data, the app provides tailored insights, reminders, and recommendations that directly improve the user’s daily financial decisions. It gives the user a chance to log their expenses separated by categories defined by them, set multiple saving goals and see their progress, and log their income. 
+
+We propose a mobile app designed to help users track their expenses and monitor their savings goals in a simple, motivating, and interactive way. Unlike existing solutions that often feel complicated or overwhelming, our app focuses on usability and personalization, making financial management accessible for everyone.
+
+The app allows users to log their daily expenses and income quickly and effortlessly, with the flexibility to create and customize their own spending categories. This gives them a clearer picture of where their money is going and helps them identify habits that may otherwise go unnoticed, such as frequent small purchases.
+
+One of the most important features is the ability to set multiple saving goals and see their progress in real time. Users told us during interviews that they often gave up on their goals because they couldn’t visualize their progress. To address this, our app uses progress bars, notifications, and friendly reminders to make saving feel tangible and rewarding, turning financial goals into small, achievable milestones.
+
+In addition, the app includes tools for comparing spending habits month by month, allowing users to reflect on their financial behavior and make more informed decisions. Personalized insights and recommendations are generated based on their data, so users can adjust their habits and reduce financial stress over time.
+
+Ultimately, our solution is not just about tracking numbers — it’s about helping users build healthier financial habits, regain control of their money, and feel more confident in their ability to achieve both short- and long-term financial goals.
 
 # 2. Analytic Personas
 
