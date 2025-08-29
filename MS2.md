@@ -35,7 +35,7 @@ Purpose: Identify desired features and priorities for a potential solution.
 * Is there anything else about your finances or tools you wish existed that we haven’t talked about?
 Purpose: Provide space for additional insights or needs that may not have been covered by previous questions.
 
-[Interview with Valeria--> Finance app](https://github.com/ACarbonellG2/MovilesG13/blob/main/Interviews/Entrevista_finance_Amalia.mp3)
+[Interview with Valeria--> Finance app](https://github.com/MovilesG13/Wiki/blob/main/Interviews/Entrevista_finance_Amalia.mp3)
 
 _Interview Transcript_
 - Hi Valeria, thank you for taking the time to talk with me. I'm working on a project and I'm interviewing students or recent-ish graduates to understand their challenges, especially in personal finance management. Can you tell me what you do? Are you working? Are you studying? 
@@ -271,7 +271,7 @@ Purpose: Identify if the interviewee already applies structured expense tracking
 * Would you find it useful to have a tool that helps you manage your finances in a more interactive way, and maybe even offers a reward?
 Purpose: Explore openness to an engaging and potentially gamified financial management tool, while identifying interest in reward-based motivation.
 
-[Audio Interview 1 finance app](https://github.com/ACarbonellG2/MovilesG13/blob/main/Interviews/entrevista1_sebastian_ramirez.mp3)
+[Audio Interview 1 finance app](https://github.com/MovilesG13/Wiki/blob/main/Interviews/entrevista1_sebastian_ramirez.mp3)
 
 **Transcription:**
 Hello, we’re here with Alejandra. So, Alejandra, do you manage your finances? Well… not very well, just so-so.
@@ -280,7 +280,7 @@ Sometimes, when I decide to handle them and really take a look, I use Excel, but
 Okay, and do you have certain categories for your expenses? For example, university expenses —since you study design— and your personal ones.
 Yes, yes, yes. Well, university, transportation, food, and then whatever is left over after that.
 
-[Audio Interview 2 finance app](https://github.com/ACarbonellG2/MovilesG13/blob/main/Interviews/entrevista2_sebastian_ramirez.mp3)
+[Audio Interview 2 finance app](https://github.com/MovilesG13/Wiki/blob/main/Interviews/entrevista2_sebastian_ramirez.mp3)
 
 **Transcription:**
 Well, here we are with Andrés. So, Andrés, do you manage your finances?
@@ -292,7 +292,7 @@ Okay, thank you, Andrés.
 
 ## 3. Interview Summary 
 
-The relevant audio segments from the interviews for both topics are compiled in the following audio file: [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/Interviews/RelevantInterviewSegments.mp3).
+The relevant audio segments from the interviews for both topics are compiled in the following audio file: [link](https://github.com/MovilesG13/Wiki/blob/main/Interviews/RelevantInterviewSegments.mp3).
 
 
 ## 4. Situations for interviews 
@@ -334,11 +334,11 @@ Ali Cifci
 
 ## 5. Journey Maps 
 We created two journey maps, one for each of the problems we were interested in solving and exploring. 
-The journey map for the finance tracking problem is shown in the following image and can also be found in the following [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/JourneyMap.png)
-![](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/JourneyMap.png)
+The journey map for the finance tracking problem is shown in the following image and can also be found in the following [link](https://github.com/MovilesG13/Wiki/blob/main/Pictures/JourneyMap.png)
+![](https://github.com/MovilesG13/Wiki/blob/main/Pictures/JourneyMap.png)
 
-The journey map for the where to eat at university problem is shown in the following image and can also be found in the following [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/JourneyMap2.jpeg)
-![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/JourneyMap2.jpeg)
+The journey map for the where to eat at university problem is shown in the following image and can also be found in the following [link](https://github.com/MovilesG13/Wiki/blob/main/Pictures/JourneyMap2.jpeg)
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/JourneyMap2.jpeg)
 
 
 
@@ -390,8 +390,8 @@ Feature Capabilities:
 * Microphone – Maybe; could be used for voice note expenses.
 * Flashlight – No
 
-We plotted each idea on an [Effort vs. Impact graph](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/effortVSimpact_finance.png), allowing us to identify quick wins and high-value features that justify higher implementation effort.
-![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/effortVSimpact_finance.png)
+We plotted each idea on an [Effort vs. Impact graph](https://github.com/MovilesG13/Wiki/blob/main/Pictures/effortVSimpact_finance.png), allowing us to identify quick wins and high-value features that justify higher implementation effort.
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/effortVSimpact_finance.png)
 
 We did the same process for the "Where to eat" at university problem. 
 
@@ -426,8 +426,8 @@ Feature Capabilities:
 * Microphone – No
 * Flashlight – No
 
-We plotted each idea on an [Effort vs. Impact graph](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/effortVSimpact_food.png), allowing us to identify quick wins and high-value features that justify higher implementation effort.
-![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/effortVSimpact_food.png)
+We plotted each idea on an [Effort vs. Impact graph](https://github.com/MovilesG13/Wiki/blob/main/Pictures/effortVSimpact_food.png), allowing us to identify quick wins and high-value features that justify higher implementation effort.
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/effortVSimpact_food.png)
 
 
 After defining the initial features for the Personal Finance Tracking App, we conducted user interviews to validate whether these functions addressed real needs. The interviews revealed common pain points: many people either didn’t track their finances at all or relied on inefficient tools such as Excel or the notes app on their phone. They reported difficulty keeping a consistent log of expenses, a lack of visibility over their spending patterns, and frustration with time-consuming manual processes.
