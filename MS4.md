@@ -6,7 +6,8 @@ Many users face difficulties in managing their personal finances because they do
 ### Proposed Solution
 We propose a mobile app that helps users track their expenses and monitor their savings goals in a simple and interactive way. By collecting and analyzing personal financial data, the app provides tailored insights, reminders, and recommendations that directly improve the user’s daily financial decisions. It gives the user a chance to log their expenses separated by categories defined by them, set multiple saving goals and see their progress, and log their income. 
 
-# 2. Personas
+# 2. Analytic Personas
+
 # 3. PAS
 
 | # | **Problem** | **Alternative** | **Solution** |
