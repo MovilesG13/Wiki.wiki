@@ -8,3 +8,5 @@
 
 ## Sprint 1
 Entregables Semanales 
+- [MS2](https://github.com/MovilesG13/Wiki/wiki/MS2)
+- [MS3](https://github.com/MovilesG13/Wiki/wiki/MS3)
