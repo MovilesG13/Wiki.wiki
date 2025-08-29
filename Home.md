@@ -1,0 +1,10 @@
+# Grupo 13 Moviles 
+
+### Miembros del grupo
+- Amalia Carbonell 202122079 
+- Sebatian Ramirez 202123415
+- Ali Cifci 202210698
+- Harold Nicolás Coca 202111176 
+
+## Sprint 1
+Entregables Semanales 
