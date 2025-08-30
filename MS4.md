@@ -89,3 +89,4 @@ Ultimately, our solution is not just about tracking numbers — it’s about hel
 * How often do users abandon the app after the onboarding process, and what are the common friction points?
 # 6. VD Map
 ![VDMAP](https://github.com/user-attachments/assets/944d2444-4c44-4132-95cd-3e553c94ab69)
+[link VDMap ](https://github.com/MovilesG13/Wiki/blob/main/Pictures/VDMAP.jpg)
