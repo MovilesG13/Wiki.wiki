@@ -40,6 +40,7 @@ In addition, the app includes tools for comparing spending habits month by month
 Ultimately, our solution is not just about tracking numbers — it’s about helping users build healthier financial habits, regain control of their money, and feel more confident in their ability to achieve both short- and long-term financial goals.
 
 # 2. Analytic Personas
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/IMG_2887.jpeg)
 
 # 3. PAS
 
