@@ -42,6 +42,9 @@ Ultimately, our solution is not just about tracking numbers — it’s about hel
 # 2. Analytic Personas
 ![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/IMG_2887.jpeg)
 
+Here is a better picture of the middle part that is not so readable in the last picture. 
+![](https://github.com/MovilesG13/Wiki/blob/main/Pictures/IMG_2888.jpeg)
+
 # 3. PAS
 
 | # | **Problem** | **Alternative** | **Solution** |
