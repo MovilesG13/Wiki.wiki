@@ -38,6 +38,38 @@ One of the most important features is the ability to set multiple saving goals a
 In addition, the app includes tools for comparing spending habits month by month, allowing users to reflect on their financial behavior and make more informed decisions. Personalized insights and recommendations are generated based on their data, so users can adjust their habits and reduce financial stress over time.
 
 Ultimately, our solution is not just about tracking numbers — it’s about helping users build healthier financial habits, regain control of their money, and feel more confident in their ability to achieve both short- and long-term financial goals.
+
+### Revenue Model
+
+To ensure monetization while keeping the user experience positive and non-intrusive, we will adopt a **freemium model** supported by multiple revenue streams:  
+
+1. **In-App Advertising (lightweight and non-invasive):**  
+   - Native ads integrated into the app feed (to blend naturally with the interface).  
+   - Optional rewarded video ads (e.g., watch a short video to unlock additional insights or customization).  
+   - Minimal banner ads for free-tier users, carefully placed to avoid disrupting usability.  
+
+2. **In-App Purchases & Subscriptions:**  
+   - Users can pay to remove ads entirely (either via a one-time purchase or a monthly subscription).  
+   - Premium features for subscribers, such as advanced analytics, personalized recommendations, and multi-goal tracking with deeper insights.  
+
+3. **Data Monetization (aggregated & anonymized):**  
+   - Aggregated spending behavior data can be valuable to banks, financial institutions, and retail companies.  
+   - We will ensure this is done ethically and transparently, without exposing personal user information.  
+
+4. **Donations (optional):**  
+   - Users who value the free version may support the app via small voluntary contributions.  
+
+This diversified model balances **user satisfaction** (by keeping the free version accessible and minimally disrupted) with **business sustainability** (by offering upgrades and monetizing data responsibly).
+
+### Value Proposal
+
+**Track your money, reach your goals.**  
+Our app helps students and young professionals take control of their finances by making expense tracking and saving simple, personalized, and motivating. With just a few taps, users can log their daily expenses and income, create custom categories, and clearly visualize their progress toward saving goals through interactive tools like progress bars and reminders.  
+
+Unlike spreadsheets or overly complex finance apps, our solution focuses on ease of use and personalization, ensuring that financial management becomes a sustainable habit rather than a chore. By offering real-time insights, monthly comparisons, and tailored recommendations, the app empowers users to reduce financial stress, identify hidden spending habits, and build confidence in achieving both short- and long-term financial goals.  
+
+We are the go-to finance app for people who want simplicity, motivation, and control—without the clutter of unnecessary features.  
+
 # **2. Problem PAS**
 
 | # | **Problem** | **Alternative** | **Solution** |
