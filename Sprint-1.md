@@ -97,10 +97,18 @@ Ultimately, our solution is not just about tracking numbers — it’s about hel
 
 # **9. Quality Scenarios**
 
-
+1. 
 | **Scenario**                  | **Accessibility for color-blind users in expense/income visualization** |
 |-------------------------------|-----------------|
 | **Quality attributes**        | Accessibility, usability, GUI responsiveness |
 | **App status and context**    | Felipe, a student, is logged into the finance app on his smartphone. He is reviewing the expense/income visualization screen where expenses are shown in red and incomes in green. |
 | **Changes in the context**    | Felipe, who is red–green color blind, tries to review his spending and income graph but cannot clearly distinguish between the color indicators. He keeps getting them confused and thinks he has spent more money than what he actually has.|
 | **System reaction**           | The app provides alternative visual cues (icons, labels, or patterns) besides color, and allows enabling a color-blind-friendly theme, ensuring Felipe can differentiate income and expenses. |
+
+2. 
+| **Scenario**                  | **Logging expenses abroad with automatic currency conversion** |
+|-------------------------------|-----------------|
+| **Quality attributes**        | Usability, internationalization, resilience, accuracy |
+| **App status and context**    | Natalia is traveling abroad for two weeks. She continues to use the app to log her daily expenses, which are now in USD instead of her default currency (COP). |
+| **Changes in the context**    | While registering a new expense, Natalia leaves the currency field empty for local expenses (default COP). For expenses abroad, she fills in “USD” in the currency field. |
+| **System reaction**           | The app detects the filled currency field, automatically converts the amount to COP using the latest exchange rate, and saves both the original (USD) and converted (COP) amounts. If the field is left blank, the system assumes COP by default. |
