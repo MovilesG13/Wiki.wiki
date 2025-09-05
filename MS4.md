@@ -124,5 +124,5 @@ Here is a better picture of the middle part that is not so readable in the last 
 
 * How often do users abandon the app after the onboarding process, and what are the common friction points?
 # 6. VD Map
-![VDMAP](https://github.com/user-attachments/assets/944d2444-4c44-4132-95cd-3e553c94ab69)
+![DVMAP_CORREGIDO](https://github.com/user-attachments/assets/6767fced-23d0-4843-b7e2-ba8b29c3e47d)
 [link VDMap ](https://github.com/MovilesG13/Wiki/blob/main/Pictures/VDMAP.jpg)
