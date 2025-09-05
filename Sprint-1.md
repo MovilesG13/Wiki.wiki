@@ -27,7 +27,7 @@
 
 
 ### Analytic Persona 
-1. The persona is Carolina Gomez, she is a data analyst who focuses on leveraging insights to support business growth, guide strategic decisions, and overcome challenges in data management and reporting. ([analytic persona](https://github.com/MovilesG13/Wiki/blob/main/Pictures/AnalyticPersona2.drawio.png)
+1. The persona is Carolina Gomez, she is a data analyst who focuses on leveraging insights to support business growth, guide strategic decisions, and overcome challenges in data management and reporting. [analytic persona](https://github.com/MovilesG13/Wiki/blob/main/Pictures/AnalyticPersona2.drawio.png)
 
 ![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/AnalyticPersona2.drawio.png)
 
