@@ -192,3 +192,19 @@ We are the go-to finance app for people who want simplicity, motivation, and con
 | **App status and context**    | Natalia is traveling abroad for two weeks. She continues to use the app to log her daily expenses, which are now in USD instead of her default currency (COP). |
 | **Changes in the context**    | While registering a new expense, Natalia leaves the currency field empty for local expenses (default COP). For expenses abroad, she fills in “USD” in the currency field. |
 | **System reaction**           | The app detects the filled currency field, automatically converts the amount to COP using the latest exchange rate, and saves both the original (USD) and converted (COP) amounts. If the field is left blank, the system assumes COP by default. |
+
+3. 
+| **Scenario**                  | **App performance with large expense history** |
+|-------------------------------|-----------------|
+| **Quality attributes**        | Performance, scalability, usability, resilience |
+| **App status and context**    | Camila has been using the finance app for two years and has logged thousands of expenses across multiple categories. She opens the “reports” section to analyze her spending history. |
+| **Changes in the context**    | Because of the large dataset, the app must process a lot of entries to generate reports and charts. |
+| **System reaction**           | The app handles data efficiently by loading summaries instead of raw entries, using pagination and caching to avoid overload. Reports are generated quickly, and the user interface remains responsive. |
+
+4. 
+| **Scenario**                  | **Using the app under low-light conditions** |
+|-------------------------------|-----------------|
+| **Quality attributes**        | Accessibility, usability, GUI responsiveness |
+| **App status and context**    | Andrés, a student, checks his expenses late at night in a dark room. He opens the app to quickly log a new expense. |
+| **Changes in the context**    | Due to the low-light environment, the bright interface causes discomfort and makes it hard for Andrés to see the screen clearly. |
+| **System reaction**           | The app automatically switches to a dark mode theme or allows Andrés to manually enable it. The text, icons, and contrast remain clear and accessible, ensuring comfortable usage without eye strain. |
