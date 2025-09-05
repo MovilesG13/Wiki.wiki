@@ -12,4 +12,5 @@ Entregables Semanales
 - [MS2](https://github.com/MovilesG13/Wiki/wiki/MS2)
 - [MS3](https://github.com/MovilesG13/Wiki/wiki/MS3)
 - [MS4](https://github.com/MovilesG13/Wiki/wiki/MS4)
-- [Sprint ](https://github.com/MovilesG13/Wiki/wiki/MS4)
+- [Sprint ](https://github.com/MovilesG13/Wiki/wiki/Sprint)
+- [Kanban Board](https://github.com/orgs/MovilesG13/projects/1/views/1?layout_template=board)
