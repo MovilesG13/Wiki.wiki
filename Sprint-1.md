@@ -156,6 +156,25 @@ We are the go-to finance app for people who want simplicity, motivation, and con
 | **System reaction**   | Opens normally, displays main screen, displays expenses screen, shows category, creates new category, saves expense, updates balance. |
 | **Execution context** | Daniel is logged into the app on his smartphone with internet access, his account and existing categories are up to date, and the system allows creating new categories. |
 
+## Functional Scenario – Setting up a savings goal
+
+| **Scenario**           | **Setting up a savings goal** |
+|------------------------|-----------------|
+| **Persona**           | Laura, a young professional, wants to save money for a new laptop she plans to buy in six months. |
+| **What is the persona doing?** | Opens the app, clicks on the menu bar “goals”, creates a new goal titled “Laptop”, enters the target amount (1,200,000 COP), sets a six-month deadline, and saves the goal. |
+| **System reaction**   | Opens normally, displays the main screen, navigates to the goals section, allows creating a new goal, stores the goal information, and displays a progress bar starting at 0%. |
+| **Execution context** | Laura is at home after work, using Wi-Fi on her smartphone. She is already logged into the app, her balance and categories are synchronized, and she has enough free storage space on her phone. |
+
+
+## Functional Scenario – Reviewing monthly spending comparison
+
+| **Scenario**           | **Reviewing monthly spending comparison** |
+|------------------------|-----------------|
+| **Persona**           | Juan, a final-year engineering student, wants to understand if he spent more on transport this month compared to the previous one. |
+| **What is the persona doing?** | Opens the app, clicks on the menu bar “reports”, selects “compare months”, chooses the category “transport”, and reviews the comparison chart between the current and previous month. |
+| **System reaction**   | Opens normally, displays the main screen, navigates to reports, processes monthly data, generates a chart, and shows spending in COP for each month side by side. |
+| **Execution context** | Juan is on the bus, connected via mobile data. He is already logged in, his expenses are updated, and the app has access to past records. |
+
 # **9. Quality Scenarios**
 
 1. 
