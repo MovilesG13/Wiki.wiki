@@ -149,7 +149,7 @@ We are the go-to finance app for people who want simplicity, motivation, and con
 | **System reaction**   | Opens normally, displays the main screen, displays expenses screen, shows categories, saves expense, updates balance. |
 | **Execution context** | Maria is in the university cafeteria during lunchtime. She has her smartphone with mobile data available. She is already logged into the app, the ‘Food’ category exists in her expense categories, and her account information is synchronized. |
 
- 
+ ## Functional Scenario – New category of expenses 
 
 | **Scenario**           | **New category of expenses** |
 |------------------------|-----------------|
