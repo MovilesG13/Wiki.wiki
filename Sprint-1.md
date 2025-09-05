@@ -131,6 +131,9 @@ We are the go-to finance app for people who want simplicity, motivation, and con
 16. How do technical issues (like slow performance) and design factors (like complex navigation) together influence user churn?  
 
 # **7. VD Map**
+![VDMAP_CORREGIDO](https://github.com/user-attachments/assets/581d12fe-0542-423f-b537-258c6c4b29b1)
+
+
 # **8. Functional Scenarios**
 
 ## Functional Scenario – Registering lunch expenses
