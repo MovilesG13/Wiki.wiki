@@ -72,6 +72,32 @@ Ultimately, our solution is not just about tracking numbers — it’s about hel
 
 # **5. Empathy Maps**
 # **6. Business Questions**
+## Type 1 – App’s Telemetry
+1. What is the distribution of iOS and Android devices where the app is installed?  
+2. What is the average app loading time, and is it within our performance goal?  
+3. In which parts of the app do crashes or freezes occur most frequently?  
+
+## Type 2 – Direct User Experience Improvement
+4. When was the last time the user registered income or expenses?  
+5. What categories does this user spend the most on?  
+6. How close is the user to reaching their saving goal?  
+7. How often does this user track their expenses (daily, weekly, monthly)?  
+
+## Type 3 – Features Analysis
+8. Which features are most associated with long-term user retention?  
+9. Are there features users frequently request that are not currently implemented?  
+10. How does our feature set compare with competitors’ most popular functionalities?  
+11. Which app features are underused by users, and what might explain this low adoption?  
+
+## Type 4 – Benefits from Data
+12. What mechanisms could make the app profitable without harming user trust?  
+13. How can aggregated user expense and saving data be leveraged to create partnerships (e.g., with banks or financial services)?  
+14. What external markets or industries could benefit from anonymized insights derived from our users’ financial behavior?  
+
+## Type 5 – Mixed Nature
+15. How often do users abandon the app after the onboarding process, and what are the common friction points?  
+16. How do technical issues (like slow performance) and design factors (like complex navigation) together influence user churn?  
+
 # **7. VD Map**
 # **8. Functional Scenarios**
 
