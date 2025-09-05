@@ -96,3 +96,11 @@ Ultimately, our solution is not just about tracking numbers — it’s about hel
 | **Execution context** | Daniel is logged into the app on his smartphone with internet access, his account and existing categories are up to date, and the system allows creating new categories. |
 
 # **9. Quality Scenarios**
+
+
+| **Scenario**                  | **Accessibility for color-blind users in expense/income visualization** |
+|-------------------------------|-----------------|
+| **Quality attributes**        | Accessibility, usability, GUI responsiveness |
+| **App status and context**    | Felipe, a student, is logged into the finance app on his smartphone. He is reviewing the expense/income visualization screen where expenses are shown in red and incomes in green. |
+| **Changes in the context**    | Felipe, who is red–green color blind, tries to review his spending and income graph but cannot clearly distinguish between the color indicators. He keeps getting them confused and thinks he has spent more money than what he actually has.|
+| **System reaction**           | The app provides alternative visual cues (icons, labels, or patterns) besides color, and allows enabling a color-blind-friendly theme, ensuring Felipe can differentiate income and expenses. |
