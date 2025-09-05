@@ -2,12 +2,14 @@
 
 ### Miembros del grupo
 - Amalia Carbonell 202122079 
+- Harold Nicolás Coca 202111176 
 - Sebatian Ramirez 202123415
 - Ali Cifci 202210698
-- Harold Nicolás Coca 202111176 
+
 
 ## Sprint 1
 Entregables Semanales 
 - [MS2](https://github.com/MovilesG13/Wiki/wiki/MS2)
 - [MS3](https://github.com/MovilesG13/Wiki/wiki/MS3)
 - [MS4](https://github.com/MovilesG13/Wiki/wiki/MS4)
+- [Sprint ](https://github.com/MovilesG13/Wiki/wiki/MS4)
