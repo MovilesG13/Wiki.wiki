@@ -74,4 +74,25 @@ Ultimately, our solution is not just about tracking numbers — it’s about hel
 # **6. Business Questions**
 # **7. VD Map**
 # **8. Functional Scenarios**
+
+## Functional Scenario – Registering lunch expenses
+
+
+
+| **Scenario**           | **Registering lunch expenses** |
+|------------------------|-----------------|
+| **Persona**           | Maria, Student at Los Andes, is trying to register her lunch in her food category expenses in the app. |
+| **What is the persona doing?** | Opens the app, clicks on the menu bar “expenses”, enters the amount spent, selects the category, saves the expense, and closes the app. |
+| **System reaction**   | Opens normally, displays the main screen, displays expenses screen, shows categories, saves expense, updates balance. |
+| **Execution context** | Maria is in the university cafeteria during lunchtime. She has her smartphone with mobile data available. She is already logged into the app, the ‘Food’ category exists in her expense categories, and her account information is synchronized. |
+
+ 
+
+| **Scenario**           | **New category of expenses** |
+|------------------------|-----------------|
+| **Persona**           | Daniel, an architecture student, wants to log expenses related to the materials he uses in projects. |
+| **What is the persona doing?** | Opens the app, clicks on the menu bar “expenses”, enters the amount spent, creates a new category related to his project spendings, and saves the expense. |
+| **System reaction**   | Opens normally, displays main screen, displays expenses screen, shows category, creates new category, saves expense, updates balance. |
+| **Execution context** | Daniel is logged into the app on his smartphone with internet access, his account and existing categories are up to date, and the system allows creating new categories. |
+
 # **9. Quality Scenarios**
