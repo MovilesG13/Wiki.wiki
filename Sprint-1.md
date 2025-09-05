@@ -20,8 +20,8 @@
 ![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Persona.png)
 
 2. The persona is Andrés, a student who is about to graduate. He is looking to manage his finances better. In this case, he considers two solutions: downloading a mobile app and creating an Excel template.
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Persona.drawio.png)
 
-![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/persona_andres.png)
 
 ### Analytic Persona 
 
