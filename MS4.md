@@ -61,6 +61,15 @@ To ensure monetization while keeping the user experience positive and non-intrus
 
 This diversified model balances **user satisfaction** (by keeping the free version accessible and minimally disrupted) with **business sustainability** (by offering upgrades and monetizing data responsibly).
 
+### Value Proposal
+
+**Track your money, reach your goals.**  
+Our app helps students and young professionals take control of their finances by making expense tracking and saving simple, personalized, and motivating. With just a few taps, users can log their daily expenses and income, create custom categories, and clearly visualize their progress toward saving goals through interactive tools like progress bars and reminders.  
+
+Unlike spreadsheets or overly complex finance apps, our solution focuses on ease of use and personalization, ensuring that financial management becomes a sustainable habit rather than a chore. By offering real-time insights, monthly comparisons, and tailored recommendations, the app empowers users to reduce financial stress, identify hidden spending habits, and build confidence in achieving both short- and long-term financial goals.  
+
+We are the go-to finance app for people who want simplicity, motivation, and control—without the clutter of unnecessary features.  
+
 
 # 2. Analytic Personas
 ![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/IMG_2887.jpeg)
