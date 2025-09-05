@@ -18,12 +18,19 @@
 ### Prospective Personas 
 1.  The persona is Valeria, a 24 year old lawyer starting her career, looking to save money, gain financial independence, and build a stable future while navigating the challenges of budgeting and expense tracking.
 ![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Persona.png)
+[Persona1](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Persona.png)
+
 
 2. The persona is Andrés, a student who is about to graduate. He is looking to manage his finances better. In this case, he considers two solutions: downloading a mobile app and creating an Excel template.
 ![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Persona.drawio.png)
+[Persona2](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Persona.drawio.png)
 
 
 ### Analytic Persona 
+1. The persona is Carolina Gomez, she is a data analyst who focuses on leveraging insights to support business growth, guide strategic decisions, and overcome challenges in data management and reporting. ([analytic persona](https://github.com/MovilesG13/Wiki/blob/main/Pictures/AnalyticPersona2.drawio.png)
+
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/AnalyticPersona2.drawio.png)
+
 
 # **5. Empathy Maps**
 # **6. Business Questions**
