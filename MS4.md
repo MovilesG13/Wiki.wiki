@@ -41,20 +41,26 @@ Ultimately, our solution is not just about tracking numbers — it’s about hel
 
 ### Revenue Model
 
-To ensure monetization while keeping the user experience positive and non-intrusive, we will adopt a freemium model supported by multiple revenue streams:
-In-App Advertising (lightweight and non-invasive):
-Native ads integrated into the app feed (to blend naturally with the interface).
-Optional rewarded video ads (e.g., watch a short video to unlock additional insights or customization).
-Minimal banner ads for free-tier users, carefully placed to avoid disrupting usability.
-In-App Purchases & Subscriptions:
-Users can pay to remove ads entirely (either via a one-time purchase or a monthly subscription).
-Premium features for subscribers, such as advanced analytics, personalized recommendations, and multi-goal tracking with deeper insights.
-Data Monetization (aggregated & anonymized):
-Aggregated spending behavior data can be valuable to banks, financial institutions, and retail companies.
-We will ensure this is done ethically and transparently, without exposing personal user information.
-Donations (optional):
-Users who value the free version may support the app via small voluntary contributions.
-This diversified model balances user satisfaction (by keeping the free version accessible and minimally disrupted) with business sustainability (by offering upgrades and monetizing data responsibly).
+To ensure monetization while keeping the user experience positive and non-intrusive, we will adopt a **freemium model** supported by multiple revenue streams:  
+
+1. **In-App Advertising (lightweight and non-invasive):**  
+   - Native ads integrated into the app feed (to blend naturally with the interface).  
+   - Optional rewarded video ads (e.g., watch a short video to unlock additional insights or customization).  
+   - Minimal banner ads for free-tier users, carefully placed to avoid disrupting usability.  
+
+2. **In-App Purchases & Subscriptions:**  
+   - Users can pay to remove ads entirely (either via a one-time purchase or a monthly subscription).  
+   - Premium features for subscribers, such as advanced analytics, personalized recommendations, and multi-goal tracking with deeper insights.  
+
+3. **Data Monetization (aggregated & anonymized):**  
+   - Aggregated spending behavior data can be valuable to banks, financial institutions, and retail companies.  
+   - We will ensure this is done ethically and transparently, without exposing personal user information.  
+
+4. **Donations (optional):**  
+   - Users who value the free version may support the app via small voluntary contributions.  
+
+This diversified model balances **user satisfaction** (by keeping the free version accessible and minimally disrupted) with **business sustainability** (by offering upgrades and monetizing data responsibly).
+
 
 # 2. Analytic Personas
 ![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/IMG_2887.jpeg)
