@@ -15,6 +15,16 @@
 
 # **3. Context Canvas**
 # **4. Personas**
+### Prospective Personas 
+1.  The persona is Valeria, a 24 year old lawyer starting her career, looking to save money, gain financial independence, and build a stable future while navigating the challenges of budgeting and expense tracking.
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Persona.png)
+
+2. The persona is Andrés, a student who is about to graduate. He is looking to manage his finances better. In this case, he considers two solutions: downloading a mobile app and creating an Excel template.
+
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/persona_andres.png)
+
+### Analytic Persona 
+
 # **5. Empathy Maps**
 # **6. Business Questions**
 # **7. VD Map**
