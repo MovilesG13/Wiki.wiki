@@ -301,3 +301,22 @@ Prospectives:
 | **App status and context**    | Andrés has set up a reminder for his rent payment due next week. |
 | **Changes in the context**    | The due date is approaching, and Andrés has not opened the app for several days. |
 | **System reaction**           | The app sends a push notification reminding him of the upcoming payment, ensuring he doesn’t miss it. |
+
+7.
+| **Scenario**           | **Resolving conflicts after offline expense edits on multiple devices** |
+|---------------------|----------------------------------------------------------------------|
+| **Quality attributes**  | Consistency, resilience, performance, usability |
+| **App status and context** | Daniela records expenses on her phone while offline during a trip. Later, she edits the same expenses on her laptop (online). Both devices hold divergent versions of several records. |
+| **Changes in the context** | When Daniela’s phone regains connectivity, both devices attempt to sync the same items, creating potential duplicates and field-level conflicts (amount, category, notes). |
+| **System reaction**   | The app sync engine uses deterministic IDs and vector clocks/timestamps to de-duplicate, applies last-writer-wins for non-critical fields, and field-level merges for notes. Conflicts that affect totals trigger a non-blocking “Review changes” banner with a concise diff. The UI stays responsive (progress indicators, retry/backoff), and a consistent ledger is produced across devices within seconds. |
+
+8.
+| **Scenario**            | **Simplified expense entry with UI shortcuts** |
+|---------------------|--------------------------------------------|
+| **Quality attributes**  | Usability, efficiency, GUI responsiveness |
+| **App status and context** | Laura, a young professional, uses the finance app daily to track small expenses (coffee, transport). She often logs them quickly between tasks at work. |
+| **Changes in the context** | Laura is in a hurry and needs to register multiple expenses quickly. Typing amounts, selecting categories, and saving one by one feels too slow. |
+| **System reaction**    | The app provides UI shortcuts such as “Quick Add” buttons with most-used categories, smart suggestions based on past entries, and one-tap saving. The interface remains responsive, reducing the number of taps/clicks required. Laura can enter 3–4 expenses in under a minute without navigating multiple screens. |
+
+
+
