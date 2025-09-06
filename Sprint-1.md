@@ -231,12 +231,18 @@ Prospectives:
 | **System reaction**   | The app loads the savings page, displays Maria’s goals, updates the progress bar for “New Phone” by adding $200, recalculates her total savings progress, and refreshes the pie chart showing the distribution across goals. |
 | **Execution context** | Maria is at home using Wi-Fi on her smartphone. She is already logged into the app, her savings goals are active, and the balance is synchronized. |
 
+
+## Functional Scenario – Exporting a monthly report of expenses
+
 | Scenario            | Exporting a monthly report of expenses |
 |---------------------|----------------------------------------|
 | Persona             | Felipe, a young professional, needs to send a summary of his monthly expenses to his financial advisor. |
 | What is the persona doing? | Felipe opens the app, goes to the Reports tab, selects “Export,” chooses the month of September, selects PDF format, and taps “Generate & Share.” He then shares the file via email directly from the app. |
 | System reaction     | The app loads normally, processes the selected month’s data, generates a PDF with expense categories and totals, saves it locally, opens the share dialog, and attaches the file to Felipe’s chosen email app. |
 | Execution context   | Felipe is at his office using mobile data. He is logged in, his expenses are synchronized, and his phone has sufficient storage to save the generated report. |
+
+
+## Functional Scenario – Generating text-based insights from expenses
 
 | Scenario            | Generating text-based insights from expenses |
 |---------------------|----------------------------------------------|
