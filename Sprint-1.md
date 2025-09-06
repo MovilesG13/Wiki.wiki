@@ -123,6 +123,19 @@ We are the go-to finance app for people who want simplicity, motivation, and con
 
 
 # **5. Empathy Maps**
+Prospectives: 
+
+1. This user is someone who wants to start saving money but struggles to understand where their money is going. They try to write down expenses and set money aside, but find it hard to stay motivated and often feel discouraged when progress toward their goal seems too slow. 
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/EmpathyMap1.png)
+
+2. This user has an irregular income, often working part-time jobs, freelance projects, or gig economy work. Because their earnings fluctuate from month to month, they find it difficult to plan ahead and prioritize expenses. They feel stress and anxiety when income is low, relief when it is high, and struggle to maintain stable savings. Their main goal is to gain visibility and control over their variable cash flow, ensuring essentials are covered before discretionary spending.
+
+
+<img width="2000" height="1250" alt="empa" src="https://github.com/user-attachments/assets/fb6e9f40-b8cc-4c74-b1d2-26639eeef68a" />
+
+3. This user is a newly graduated individual starting their first job. While they are excited about achieving financial independence and proud when they manage to save, they also feel overwhelmed by responsibilities, rising living costs, and the lack of clarity about where their money goes. They think about the need to take finances seriously and build a solid financial base but struggle with occasional overspending and limited budgeting tools.
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/EmpathyMap2.png)
+)
 # **6. Business Questions**
 ## Type 1 – App’s Telemetry
 1. What is the distribution of iOS and Android devices where the app is installed?  
