@@ -104,6 +104,8 @@ We are the go-to finance app for people who want simplicity, motivation, and con
 | 8 | When I get paid, I don't separate my money into savings or spending categories. | When I remember, I set money aside. It's not the same amount every time but I reduce the amount on my normal account so I can control my expenditure. | The app lets you log income and gives you the option to separate the income into multiple savings, or categories. |
 
 # **3. Context Canvas**
+<img width="869" height="539" alt="image" src="https://github.com/user-attachments/assets/f84cd7ff-2b05-4f27-bf58-9199dde2302a" />
+
 # **4. Personas**
 ### Prospective Personas 
 1.  The persona is Valeria, a 24 year old lawyer starting her career, looking to save money, gain financial independence, and build a stable future while navigating the challenges of budgeting and expense tracking.
