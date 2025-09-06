@@ -231,6 +231,21 @@ Prospectives:
 | **System reaction**   | The app loads the savings page, displays Maria’s goals, updates the progress bar for “New Phone” by adding $200, recalculates her total savings progress, and refreshes the pie chart showing the distribution across goals. |
 | **Execution context** | Maria is at home using Wi-Fi on her smartphone. She is already logged into the app, her savings goals are active, and the balance is synchronized. |
 
+| Scenario            | Exporting a monthly report of expenses |
+|---------------------|----------------------------------------|
+| Persona             | Felipe, a young professional, needs to send a summary of his monthly expenses to his financial advisor. |
+| What is the persona doing? | Felipe opens the app, goes to the Reports tab, selects “Export,” chooses the month of September, selects PDF format, and taps “Generate & Share.” He then shares the file via email directly from the app. |
+| System reaction     | The app loads normally, processes the selected month’s data, generates a PDF with expense categories and totals, saves it locally, opens the share dialog, and attaches the file to Felipe’s chosen email app. |
+| Execution context   | Felipe is at his office using mobile data. He is logged in, his expenses are synchronized, and his phone has sufficient storage to save the generated report. |
+
+| Scenario            | Generating text-based insights from expenses |
+|---------------------|----------------------------------------------|
+| Persona             | Valeria, a recent graduate, wants to quickly understand her spending habits without reading charts. |
+| What is the persona doing? | Valeria opens the app, taps “Insights,” and requests a summary. The app generates plain-text insights like: “You spent 25% more on food this month compared to last month.” |
+| System reaction     | The app opens normally, analyzes expense data, generates natural language insights, and displays them in the Insights tab. |
+| Execution context   | Valeria is commuting on the metro with intermittent mobile data. She is logged into the app, her expenses are up to date, and she prefers text over visuals for quick reading. |
+
+
 # **9. Quality Scenarios**
 
 1. 
