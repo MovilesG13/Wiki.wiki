@@ -303,12 +303,13 @@ Prospectives:
 | **System reaction**           | The app sends a push notification reminding him of the upcoming payment, ensuring he doesn’t miss it. |
 
 7.
-| **Scenario**           | **Resolving conflicts after offline expense edits on multiple devices** |
-|---------------------|----------------------------------------------------------------------|
-| **Quality attributes**  | Consistency, resilience, performance, usability |
-| **App status and context** | Daniela records expenses on her phone while offline during a trip. Later, she edits the same expenses on her laptop (online). Both devices hold divergent versions of several records. |
-| **Changes in the context** | When Daniela’s phone regains connectivity, both devices attempt to sync the same items, creating potential duplicates and field-level conflicts (amount, category, notes). |
-| **System reaction**   | The app sync engine uses deterministic IDs and vector clocks/timestamps to de-duplicate, applies last-writer-wins for non-critical fields, and field-level merges for notes. Conflicts that affect totals trigger a non-blocking “Review changes” banner with a concise diff. The UI stays responsive (progress indicators, retry/backoff), and a consistent ledger is produced across devices within seconds. |
+| **Scenario**            | **Biometric authentication for accessing sensitive financial data** |
+|---------------------|-----------------------------------------------------------------|
+| **Quality attributes**  | Security, privacy, usability |
+| **App status and context** | Natalia, a student, has her session permanently logged into the finance app on her smartphone. She opens the app to check her detailed expense reports. |
+| **Changes in the context** | Since the app keeps sessions active, anyone with physical access to Natalia’s phone could open the app and view her financial data. |
+| **System reaction**     | When Natalia tries to access sensitive sections (reports, savings goals, or exporting data), the app requests Face ID (or fingerprint/PIN fallback). Basic functions like quick expense entry remain available without friction, but critical financial data stays protected by biometrics. |
+
 
 8.
 | **Scenario**            | **Simplified expense entry with UI shortcuts** |
