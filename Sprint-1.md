@@ -197,6 +197,25 @@ We are the go-to finance app for people who want simplicity, motivation, and con
 | **System reaction**   | Opens normally, displays the main screen, navigates to reports, processes monthly data, generates a chart, and shows spending in COP for each month side by side. |
 | **Execution context** | Juan is on the bus, connected via mobile data. He is already logged in, his expenses are updated, and the app has access to past records. |
 
+## Functional Scenario – Receiving income and distributing automatically
+
+| **Scenario**           | **Registering a monthly salary income and automatically splitting it into savings and categories.** |
+|------------------------|-----------------|
+| **Persona**           | Andrés, a recent graduate, has just received his salary and wants to distribute it into different categories and a savings goal automatically. |
+| **What is the persona doing?** | Andrés opens the app, goes to the Income (Ingresos) tab, enters $2,500 under Amount, writes “Monthly Salary” as description, selects “Salary” as the category, sets today’s date, and checks Auto-Distribute. The app applies his rules: 20% savings, 50% living expenses, 20% personal, 10% entertainment. He taps Add Income. |
+| **System reaction**   | The app opens normally, processes the $2,500 entry, saves it under “Salary,” splits it according to Andrés’ preset distribution, updates his savings goals and spending categories, and shows the new transaction in Recent Income. |
+| **Execution context** | Andrés is on his laptop with internet access. He is logged in, his income categories and distribution rules are already configured, and his goals are synced. |
+
+
+## Functional Scenario – Adding money to a savings goal
+
+| **Scenario**           | **Adding money toward a savings goal.** |
+|------------------------|-----------------|
+| **Persona**           | Maria, a student, wants to allocate part of her tutoring payment to her “New Phone” savings goal. |
+| **What is the persona doing?** | Maria opens the app, navigates to the Savings (Ahorros) tab, selects the goal “New Phone,” taps Add Contribution, enters $200, and saves it.. |
+| **System reaction**   | The app loads the savings page, displays Maria’s goals, updates the progress bar for “New Phone” by adding $200, recalculates her total savings progress, and refreshes the pie chart showing the distribution across goals. |
+| **Execution context** | Maria is at home using Wi-Fi on her smartphone. She is already logged into the app, her savings goals are active, and the balance is synchronized. |
+
 # **9. Quality Scenarios**
 
 1. 
