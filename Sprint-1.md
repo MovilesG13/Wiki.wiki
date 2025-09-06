@@ -249,3 +249,19 @@ We are the go-to finance app for people who want simplicity, motivation, and con
 | **App status and context**    | Andrés, a student, checks his expenses late at night in a dark room. He opens the app to quickly log a new expense. |
 | **Changes in the context**    | Due to the low-light environment, the bright interface causes discomfort and makes it hard for Andrés to see the screen clearly. |
 | **System reaction**           | The app automatically switches to a dark mode theme or allows Andrés to manually enable it. The text, icons, and contrast remain clear and accessible, ensuring comfortable usage without eye strain. |
+
+5. 
+| **Scenario**                  | **App responsiveness with poor internet** |
+|-------------------------------|-----------------|
+| **Quality attributes**        | Performance, usability, resilience |
+| **App status and context**    | Sofía opens the app in a café with very weak Wi-Fi to quickly check her balance. |
+| **Changes in the context**    | The network is slow, causing delays in loading updated data. |
+| **System reaction**           | The app shows cached data immediately while it tries to refresh in the background, so Sofía can still use the app without long waiting times. |
+
+6. 
+| **Scenario**                  | **Notifications for upcoming paymentss** |
+|-------------------------------|-----------------|
+| **Quality attributes**        | Usability, reliability, timeliness |
+| **App status and context**    | Andrés has set up a reminder for his rent payment due next week. |
+| **Changes in the context**    | The due date is approaching, and Andrés has not opened the app for several days. |
+| **System reaction**           | The app sends a push notification reminding him of the upcoming payment, ensuring he doesn’t miss it. |
