@@ -66,3 +66,25 @@ We’re using Nunito as our main font. It’s modern, clean, and easy to read, w
 
 <img src="https://github.com/MovilesG13/Wiki/blob/main/Pictures/Font.png" width="600">
 
+
+## Icons 
+
+- **Expenses** (red button, circle with plus inside) 
+Represents adding a new expense. The plus inside a circle suggests an action being added, and the red color emphasizes urgency and spending.  
+
+- **Income** (green button, trending up arrow)  
+The upward arrow reflects growth and positive flow, which naturally connects with money coming in. Green reinforces the idea of profit and financial health.  
+
+- **Main Action** (blue button, plus sign)  
+A simple plus sign in blue acts as the main entry point for new actions. Blue conveys stability and trust, while the plus communicates adding something important.  
+
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Icons1.png)
+
+**Navigation Bar Icons**
+- **Home (house icon, light blue):** Represents the main dashboard where the user starts.  
+- **Savings (target icon):** The target symbol reflects goals and focus, which aligns with saving objectives.  
+- **Reports (bar chart):** A universal symbol for data and analytics, helping users visualize their financial activity.  
+- **Profile (user silhouette):** A classic icon representing personal settings and identity.  
+
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Icons2.png)
+
