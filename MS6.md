@@ -16,8 +16,6 @@ In summary, the value proposition of our app lies on it being user friendly, per
 
 ## Color Palette 
 
-
-
 Our application uses a carefully chosen color palette to ensure clarity, usability, and consistency.  
 The primary tones are shades of **blue**, complemented by **red for expenses**, **green for income**, and **neutral black/white/gray** for readability and structure.
 <img src="https://github.com/MovilesG13/Wiki/blob/main/Pictures/ColorPalette.png" width="600">
@@ -62,4 +60,9 @@ The primary tones are shades of **blue**, complemented by **red for expenses**, 
 - **Green for income**: Linked to **growth, prosperity, and safety**, creating a clear signal of positive financial health.  
 - **Neutral colors (black, white, gray)**: Provide a **balanced, modern, and accessible interface**, ensuring all information is easy to read and visually consistent.
 
+## Font 
+
+We’re using Nunito as our main font. It’s modern, clean, and easy to read, which makes it perfect for showing financial information clearly. The rounded shapes give the app a friendlier feel without losing professionalism, and it works well on different screen sizes so users can quickly understand their data.
+
+<img src="https://github.com/MovilesG13/Wiki/blob/main/Pictures/Font.png" width="600">
 
