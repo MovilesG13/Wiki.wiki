@@ -10,3 +10,56 @@ The value comes from:
 * Actionable insights: Monthly summaries and comparisons of spending habits give users clear visibility of where their money goes and how their spending habits change through different months. 
 
 In summary, the value proposition of our app lies on it being user friendly, personalized and accessible. We believe people want to gain better understanding and control of their spending habits but they just don't have the tools. Our app will help people see where their money is going, even if it's savings or expenses. 
+
+
+# **2. UI/UX Design**
+
+## Color Palette 
+
+
+
+Our application uses a carefully chosen color palette to ensure clarity, usability, and consistency.  
+The primary tones are shades of **blue**, complemented by **red for expenses**, **green for income**, and **neutral black/white/gray** for readability and structure.
+<img src="https://github.com/MovilesG13/Wiki/blob/main/Pictures/ColorPalette.png" width="600">
+
+- **Light Blue (#a7c7e7)** 
+  - Usage: Primary brand color, navigation bar, key highlights.  
+  - Purpose: Establishes trust, professionalism, and stability.
+
+- **Blue (#0048c4)**  
+  - Usage: Backgrounds, secondary elements, charts.  
+  - Purpose: Provides contrast with lighter  blue while keeping harmony.
+
+- **Sky Blue (#bde3f6)**  
+  - Usage: Highlights (percentages, progress indicators, income values).  
+  - Purpose: Adds freshness and emphasis without being overwhelming.
+
+- **Gray (#e8e8e8)**  
+  - Usage: Dividers, borders, neutral backgrounds.  
+  - Purpose: Brings balance and separates content without distraction.
+
+- **Red (#fa2e38)**  
+  - Usage: Expenses, negative values, alerts.  
+  - Purpose: Immediately signals outflow and warnings.
+
+- **Green (#06c951)**  
+  - Usage: Income, positive values, confirmations.  
+  - Purpose: Represents growth, success, and financial health.
+
+- **White (#ffffff)**  
+  - Usage: Main background color.  
+  - Purpose: Ensures readability and a clean, modern interface.
+
+- **Black (#000000)**  
+  - Usage: Primary text color.  
+  - Purpose: Guarantees strong contrast and legibility.
+
+
+## Rationale
+
+- **Blue palette for finance**: Blue conveys **trust, security, and stability**, which are key in financial applications. It helps users feel confident managing money.  
+- **Red for expenses**: Universally associated with **loss, danger, and reduction**, making it intuitive to represent money outflow.  
+- **Green for income**: Linked to **growth, prosperity, and safety**, creating a clear signal of positive financial health.  
+- **Neutral colors (black, white, gray)**: Provide a **balanced, modern, and accessible interface**, ensuring all information is easy to read and visually consistent.
+
+
