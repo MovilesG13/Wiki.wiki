@@ -92,3 +92,9 @@ A simple plus sign in blue acts as the main entry point for new actions. Blue co
 
 <img width="216" height="197" alt="LOGO" src="https://github.com/user-attachments/assets/23072056-4829-4036-9a80-a9fb6f6bc439" />
 
+## UI Prototype
+
+This is our [prototype](https://path-limb-93367539.figma.site), created in Figma, which demonstrates the main features of our personal finance app. To start, users can log in with any email and password, which makes it easy to access and explore the platform. Once inside, the home screen provides a clear overview of the user’s financial situation. It includes the general balance, a graph that illustrates income, expenses, and balance over time, as well as saving goals displayed with progress bars and percentages. Below that, recent transactions are listed so users can quickly review their latest financial activities.
+In addition, we designed simple and intuitive screens to add new expenses and new income, making it easier to keep track of daily movements. The goals section allows users to see each saving goal in more detail, monitor their progress, and create new goals whenever needed. Finally, the report screen gives users the possibility to analyze their financial performance by comparing results with previous months, helping them identify patterns and make better financial decisions.
+
+
