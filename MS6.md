@@ -99,5 +99,5 @@ In addition, we designed simple and intuitive screens to add new expenses and ne
 
 ## Navitation Patterns
 
-<img width="5000" height="3000" alt="Navigation Patterns_2" src="https://github.com/user-attachments/assets/9fc445f1-faa5-406a-9226-29cb128d94b1" />
+<img width="20000" height="3000" alt="Navigation Patterns_2" src="https://github.com/user-attachments/assets/9fc445f1-faa5-406a-9226-29cb128d94b1" />
 
