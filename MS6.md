@@ -99,4 +99,6 @@ In addition, we designed simple and intuitive screens to add new expenses and ne
 
 ## Navitation Patterns
 
+Open the link below to visualize the diagram for the navigation patterns.
+
 https://excalidraw.com/#json=bWRwT1NlftL3Omspd3B0W,XB5igY5uPUM6GIz0gl2MRw
