@@ -88,3 +88,7 @@ A simple plus sign in blue acts as the main entry point for new actions. Blue co
 
 ![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Icons2.png)
 
+## App Logo
+
+<img width="216" height="197" alt="LOGO" src="https://github.com/user-attachments/assets/23072056-4829-4036-9a80-a9fb6f6bc439" />
+
