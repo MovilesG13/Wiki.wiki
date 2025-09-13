@@ -102,3 +102,8 @@ In addition, we designed simple and intuitive screens to add new expenses and ne
 Open the link below to visualize the diagram for the navigation patterns.
 
 https://excalidraw.com/#json=bWRwT1NlftL3Omspd3B0W,XB5igY5uPUM6GIz0gl2MRw
+
+The diagram is also available on the pictures folder:
+
+![Navitation Patterns](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Navigation%20Patterns_2.png)
+
