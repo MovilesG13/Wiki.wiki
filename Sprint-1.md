@@ -320,4 +320,7 @@ Prospectives:
 | **System reaction**    | The app provides UI shortcuts such as “Quick Add” buttons with most-used categories, smart suggestions based on past entries, and one-tap saving. The interface remains responsive, reducing the number of taps/clicks required. Laura can enter 3–4 expenses in under a minute without navigating multiple screens. |
 
 
+# Ethics Video
+https://youtu.be/dVWRTMpdKiw
+
 
