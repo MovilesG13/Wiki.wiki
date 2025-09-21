@@ -8,6 +8,7 @@ The CAS features helps us tailor the app’s behavior to the user’s specific c
 # Views
 ## Native Prototypes 
 **Flutter -** https://github.com/MovilesG13/Flutter/tree/Develop
+
 **Kotlin-** 
 ## Flutter  (Amalia Carbonell & Nicolas Coca) 
 **1. Welcome Screen-** This screen shows the app name and logo, followed by a log in and sign up button to choose. 
