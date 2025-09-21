@@ -6,6 +6,9 @@ The smart features in our app create value by making financial management easier
 The CAS features helps us tailor the app’s behavior to the user’s specific context. For instance, the app can send reminders about upcoming bills right when the user gets their salary, or suggest saving a portion of unexpected income. If the system detects frequent spending in certain categories, it can propose budget adjustments adapted to the user’s lifestyle. By being context-aware, the app provides timely, relevant, and actionable insights—helping users stay in control and maximize the positive impact of their financial choices.
 
 # Views
+## Native Prototypes 
+**Flutter -** https://github.com/MovilesG13/Flutter/tree/Develop
+**Kotlin-** 
 ## Flutter  (Amalia Carbonell & Nicolas Coca) 
 **1. Welcome Screen-** This screen shows the app name and logo, followed by a log in and sign up button to choose. 
 
