@@ -6,7 +6,7 @@ The smart features in our app create value by making financial management easier
 The CAS features helps us tailor the app’s behavior to the user’s specific context. For instance, the app can send reminders about upcoming bills right when the user gets their salary, or suggest saving a portion of unexpected income. If the system detects frequent spending in certain categories, it can propose budget adjustments adapted to the user’s lifestyle. By being context-aware, the app provides timely, relevant, and actionable insights—helping users stay in control and maximize the positive impact of their financial choices.
 
 # Views
-## Flutter 
+## Flutter  (Amalia Carbonell & Nicolas Coca) 
 **1. Welcome Screen-** This screen shows the app name and logo, followed by a log in and sign up button to choose. 
 
 <img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Pantalla1.png" width="300">
@@ -25,11 +25,11 @@ The CAS features helps us tailor the app’s behavior to the user’s specific c
 
 [SignUp](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Signup.png)
 
-**4. MAIN SCREEN-** This screen shows the app name and logo followed by boxes to fill in the users username and its password. 
+**4. HomeScreen-** This is the home screen of the app. It shows a welcoming message for the user,  displays a graph to show the income, expenses and balance of the user. It also shows a summary of the saving goals. It shows the name, amount they have and amount they want to reach, a progress bar to visually see their progress and the percentage they are on. 
 
-<img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Login.png" width="300">
+<img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Main.png" width="300">
 
-[Main](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Login.png)
+[Main](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Main.png)
 
 
 **5. Income-** This screen lets the user register income. It asks for the amount, description, category. It allows the user to enter the date of the income and write any notes that are necessary. 
@@ -38,11 +38,11 @@ The CAS features helps us tailor the app’s behavior to the user’s specific c
 
 [Income](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Income.png)
 
-**6. Expenses-** This screen lets the user register and expense. It asks for the amount and category. It allows the user to enter the date of the expense and write any notes that may be necessary in description. 
+**6. Expenses-** This screen lets the user register an expense. It asks for the amount, description and category. It allows the user to enter the date of the expense and write any notes that may be necessary. 
 
-<img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Income.png" width="300">
+<img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Expenses.png" width="300">
 
-[Expenses](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Income.png)
+[Expenses](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Expenses.png)
 
 **7. Saving Summary -** This screen lets the user see their saving goals. They can see the amount of money they have saved and progress towards the saving accumulative goals, that means all saving goals added together. The screen displays the amount of goals there are and the monthly savings amount. There is also a savings distribution graph. 
 
