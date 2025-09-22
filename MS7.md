@@ -64,3 +64,33 @@ The CAS features helps us tailor the app’s behavior to the user’s specific c
 [Savings "My Goals"](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Savings1.png)
 
 ## Flutter  (Sebastian Ramirez & Ali Cifci) 
+
+1. **Home**
+   *Landing screen with the monthly balance header, a simulated financial overview chart, “Saving Goals” section, and the bottom navigation.*
+   ![home\_screen](https://raw.githubusercontent.com/MovilesG13/Wiki/main/ImagenesKotlin/home_screen.png)
+   [[View image in repo](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/home_screen.png)](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/home_screen.png)
+
+2. **Home (FAB expanded)**
+   *Shows the “+” speed-dial with two actions: add income (green) and add expense (red).*
+   ![home\_screen\_button](https://raw.githubusercontent.com/MovilesG13/Wiki/main/ImagenesKotlin/home_screen_button.png)
+   [[View image in repo](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/home_screen_button.png)](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/home_screen_button.png)
+
+3. **Add Income**
+   *Form to register a new income: amount, description, category, date, and notes. Green header and Light Blue save button.*
+   ![add\_income](https://raw.githubusercontent.com/MovilesG13/Wiki/main/ImagenesKotlin/add_income.png)
+   [[View image in repo](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/add_income.png)](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/add_income.png)
+
+4. **Add Expense**
+   *Form to register a new expense: amount, description, category, date, and notes. Red header and Red save button.*
+   ![add\_expenses](https://raw.githubusercontent.com/MovilesG13/Wiki/main/ImagenesKotlin/add_expenses.png)
+   [[View image in repo](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/add_expenses.png)](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/add_expenses.png)
+
+5. **Savings — Summary**
+   *Top “Total Progress” card, two KPIs (Active Goals, Monthly Savings), and a donut chart for “Savings Distribution”.*
+   ![savings\_summary](https://raw.githubusercontent.com/MovilesG13/Wiki/main/ImagenesKotlin/savings_summary.png)
+   [[View image in repo](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/savings_summary.png)](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/savings_summary.png)
+
+6. **Savings — My Goals**
+   *Goal cards with icon, progress bar, missing amount, monthly contribution, estimated time, and “Add Money” CTA.*
+   ![savings\_mygoals](https://raw.githubusercontent.com/MovilesG13/Wiki/main/ImagenesKotlin/savings_mygoals.png)
+   [[View image in repo](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/savings_mygoals.png)](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/savings_mygoals.png)
