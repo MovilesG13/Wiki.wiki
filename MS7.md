@@ -67,8 +67,9 @@ The CAS features helps us tailor the app’s behavior to the user’s specific c
 
 1. **Home**
    *Landing screen with the monthly balance header, a simulated financial overview chart, “Saving Goals” section, and the bottom navigation.*
-   ![home\_screen](https://raw.githubusercontent.com/MovilesG13/Wiki/main/ImagenesKotlin/home_screen.png)
-   [[View image in repo](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/home_screen.png)](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/home_screen.png)
+
+   <img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/home_screen.png" width="300">
+   [[Home Screen](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/home_screen.png)]
 
 2. **Home (FAB expanded)**
    *Shows the “+” speed-dial with two actions: add income (green) and add expense (red).*
