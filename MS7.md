@@ -31,9 +31,12 @@ The CAS features helps us tailor the app’s behavior to the user’s specific c
 
 **4. HomeScreen-** This is the home screen of the app. It shows a welcoming message for the user,  displays a graph to show the income, expenses and balance of the user. It also shows a summary of the saving goals. It shows the name, amount they have and amount they want to reach, a progress bar to visually see their progress and the percentage they are on. 
 
-<img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Main.png" width="300">
+<img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Main1.png" width="300">
+<img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Main2.png" width="300">
 
-[Main](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Main.png)
+[Main](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Main1.png)
+
+[Main2](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Main2.png)
 
 
 **5. Income-** This screen lets the user register income. It asks for the amount, description, category. It allows the user to enter the date of the income and write any notes that are necessary. 
