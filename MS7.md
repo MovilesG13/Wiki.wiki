@@ -9,7 +9,7 @@ The CAS features helps us tailor the app’s behavior to the user’s specific c
 ## Native Prototypes 
 **Flutter -** https://github.com/MovilesG13/Flutter/tree/Develop
 
-**Kotlin-** 
+**Kotlin -** https://github.com/MovilesG13/Kotlin/tree/dev 
 ## Flutter  (Amalia Carbonell & Nicolas Coca) 
 **1. Welcome Screen-** This screen shows the app name and logo, followed by a log in and sign up button to choose. 
 
@@ -62,3 +62,5 @@ The CAS features helps us tailor the app’s behavior to the user’s specific c
 <img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Savings1.png" width="300">
 
 [Savings "My Goals"](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/Savings1.png)
+
+## Flutter  (Sebastian Ramirez & Ali Cifci) 
