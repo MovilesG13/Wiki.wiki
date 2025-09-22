@@ -68,36 +68,42 @@ The CAS features helps us tailor the app’s behavior to the user’s specific c
 1. **Home**
    *Landing screen with the monthly balance header, a simulated financial overview chart, “Saving Goals” section, and the bottom navigation.*
 
-   <img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/home_screen.png" width="300">  
+   <img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/home_screen.png" width="300">
+  
    [Home Screen](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/home_screen.png)
 
 2. **Home (FAB expanded)**
    *Shows the “+” speed-dial with two actions: add income (green) and add expense (red).*
 
    <img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/home_screen_button.png" width="300">  
+
    [Home (FAB expanded)](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/home_screen_button.png)
 
 3. **Add Income**
    *Form to register a new income: amount, description, category, date, and notes. Green header and Light Blue save button.*
 
    <img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/add_income.png" width="300">  
+
    [Add Income](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/add_income.png)
 
 4. **Add Expense**
    *Form to register a new expense: amount, description, category, date, and notes. Red header and Red save button.*
 
    <img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/add_expenses.png" width="300">  
+
    [Add Expense](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/add_expenses.png)
 
 5. **Savings — Summary**
    *Top “Total Progress” card, two KPIs (Active Goals, Monthly Savings), and a donut chart for “Savings Distribution”.*
 
    <img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/savings_summary.png" width="300">  
+
    [Savings — Summary](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/savings_summary.png)
 
 6. **Savings — My Goals**
    *Goal cards with icon, progress bar, missing amount, monthly contribution, estimated time, and “Add Money” CTA.*
 
    <img src="https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/savings_mygoals.png" width="300">  
+
    [Savings — My Goals](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/savings_mygoals.png)
 
