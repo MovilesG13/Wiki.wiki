@@ -107,3 +107,13 @@ The CAS features helps us tailor the app’s behavior to the user’s specific c
 
    [Savings — My Goals](https://github.com/MovilesG13/Wiki/blob/main/ImagenesKotlin/savings_mygoals.png)
 
+7. Welcome Screen-** This screen shows the app name and logo, followed by a log in and sign up button to choose. 
+<img src="https://github.com/MovilesG13/Wiki/blob/8b64a53f15384fbae24bddfa0acf11db5b017311/ImagenesKotlin/MainScreen.png" width="300">
+
+8. Log In Screen-** This screen shows the app name and logo followed by boxes to fill in the users username and its password. 
+<img src="https://github.com/MovilesG13/Wiki/blob/8b64a53f15384fbae24bddfa0acf11db5b017311/ImagenesKotlin/LogIn.png" width="300">
+
+9. Sign Up Screen-** This screen shows the app name and logo followed by boxes to fill in the users name, email and its password. 
+<img src="https://github.com/MovilesG13/Wiki/blob/8b64a53f15384fbae24bddfa0acf11db5b017311/ImagenesKotlin/SignUp.png" width="300">
+
+
