@@ -14,11 +14,12 @@ The following list shows the business questions that were implemented in this sp
 - Rationale: This question helps users stay motivated by showing their progress toward specific saving goals (e.g., a new phone or vacation). Visualizing how much they’ve saved compared to the target makes goals feel achievable and reduces the risk of users abandoning them.
 - Implementation: Each saving goal has a target amount and a current saved value. The app calculates progress as a percentage (saved / target * 100) and displays it in real time through a progress bar or percentage indicator on the goals screen.
 
+3. When was the last time the user registered income or expenses?
+
+
 
 
 **Type 3 – Features Analysis**
+4. How does our feature set compare with competitors most popular functionalities ?
 
 
-**Type 4 – Benefits from Data**
-
-**Type 5 – Mixed Nature**
