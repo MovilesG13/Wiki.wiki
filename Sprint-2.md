@@ -33,8 +33,12 @@ The following list shows the business questions that were implemented in this sp
 8. Firebase integration for data storage (expenses, incomes, goals, and user actions stored in Firestore).
 
 a) Sensor → cámara en notas.
+
 b) Type 2 → categorías de gasto.
+
 d) Smart feature → progreso dinámico de metas.
+
 e) Authentication → login.
+
 f) External service → Firebase Firestore.
 
