@@ -16,10 +16,12 @@ The following list shows the business questions that were implemented in this sp
 
 3. When was the last time the user registered income or expenses?
 
-
-
-
 **Type 3 – Features Analysis**
+
 4. How does our feature set compare with competitors most popular functionalities ?
+
+
+# Analytic Pipeline
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Pipeline.png)
 
 
