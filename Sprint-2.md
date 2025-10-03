@@ -2,9 +2,6 @@
 
 The following list shows the business questions that were implemented in this sprint, with their respective type and rationale
 
-**Type 1 – App’s Telemetry**
-
-
 **Type 2 – Direct User Experience Improvement**
 
 1. What categories does this user spend the most on?
