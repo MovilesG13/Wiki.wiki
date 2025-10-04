@@ -19,4 +19,4 @@ Entregables Semanales
 Entregables Semanales 
 - [MS6](https://github.com/MovilesG13/Wiki/wiki/MS6)
 - [MS7](https://github.com/MovilesG13/Wiki/wiki/MS7)
-- [Sprint 2] (https://github.com/MovilesG13/Wiki/wiki/Sprint-2)
+- [Sprint 2](https://github.com/MovilesG13/Wiki/wiki/Sprint-2)
