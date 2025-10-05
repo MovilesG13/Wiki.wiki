@@ -49,3 +49,11 @@ f) External service → Firebase Firestore.
 
 # Arquitectural Design
 
+**Diagram 1 - Presentation/Data/Firebase Layers**
+
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Arquitectura%20alto%20nivel%20_%20Mermaid%20Chart-2025-10-03-223416.png)
+
+This diagram illustrates the overall architecture of the Monify application following the MVVM (Model-View-ViewModel) pattern with Repository abstraction. The Presentation Layer consists of Compose UI screens that observe state from ViewModels, which manage UI state and coordinate business logic. The Data Layer includes repositories that abstract data sources and handle communication with Firebase services. The Firebase Backend layer encompasses Authentication for user management, Cloud Functions for serverless business logic execution (createExpense, createIncome, getMonthlySummary), Firestore Database for persistent data storage, and Cloud Storage for receipt images. This layered architecture ensures separation of concerns, testability, and maintainability by clearly defining responsibilities for each component and establishing unidirectional data flow from the UI through ViewModels to Repositories and finally to Firebase services.
+
+
+
