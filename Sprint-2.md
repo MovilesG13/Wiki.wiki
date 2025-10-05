@@ -12,16 +12,16 @@ The following list shows the business questions that were implemented in this sp
 - Implementation: Each saving goal has a target amount and a current saved value. The app calculates progress as a percentage (saved / target * 100) and displays it in real time through a progress bar or percentage indicator on the goals screen.
 
 3. When was the last time the user registered income or expenses?
+- Rationale: This question helps users maintain awareness of their recent financial activity. By knowing when they last recorded an income or expense, users can identify gaps in tracking their finances, avoid forgetting transactions, and stay consistent with their budgeting habits. From the business perspective, tracking user activity timing can help detect engagement patterns and optimize notifications or reminders.
+- Implementation: Each transaction (income or expense) is timestamped when recorded. The app queries the most recent transaction from the user’s stream of movements and displays the date or time in the UI, for example, in a summary section or in the home dashboard.
 
 **Type 3 – Features Analysis**
 
 4. How does our feature set compare with competitors most popular functionalities ?
 
-Rationale:
-This question evaluates how Monify’s current features align with the core and advanced functionalities offered by leading personal finance apps like Mint, YNAB, and Simplifi. Understanding these differences helps identify areas of strength (such as manual tracking, savings goals, and financial overviews) and gaps that limit competitiveness. From a product perspective, this analysis guides strategic feature development to enhance user experience and market position.
+- Rationale: This question evaluates how Monify’s current features align with the core and advanced functionalities offered by leading personal finance apps like Mint, YNAB, and Simplifi. Understanding these differences helps identify areas of strength (such as manual tracking, savings goals, and financial overviews) and gaps that limit competitiveness. From a product perspective, this analysis guides strategic feature development to enhance user experience and market position.
 
-Implementation:
-Monify currently includes essential features such as manual expense entry, goal tracking, and cloud-based authentication. However, competitors differentiate themselves with automated bank syncing, advanced budgeting, investment and net worth tracking, credit score monitoring, and bill/subscription management. Closing these gaps would involve integrating APIs for financial data aggregation (e.g., Plaid), developing dynamic budgeting tools, and expanding analytics to provide users with a more automated and holistic financial experience.
+- Implementation: Monify currently includes essential features such as manual expense entry, goal tracking, and cloud-based authentication. However, competitors differentiate themselves with automated bank syncing, advanced budgeting, investment and net worth tracking, credit score monitoring, and bill/subscription management. Closing these gaps would involve integrating APIs for financial data aggregation (e.g., Plaid), developing dynamic budgeting tools, and expanding analytics to provide users with a more automated and holistic financial experience.
 
 # Analytic Pipeline
 ![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Pipeline.png)
