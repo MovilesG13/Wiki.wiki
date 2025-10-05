@@ -15,9 +15,14 @@ The following list shows the business questions that were implemented in this sp
 - Rationale: This question helps users maintain awareness of their recent financial activity. By knowing when they last recorded an income or expense, users can identify gaps in tracking their finances, avoid forgetting transactions, and stay consistent with their budgeting habits. From the business perspective, tracking user activity timing can help detect engagement patterns and optimize notifications or reminders.
 - Implementation: Each transaction (income or expense) is timestamped when recorded. The app queries the most recent transaction from the user’s stream of movements and displays the date or time in the UI, for example, in a summary section or in the home dashboard.
 
+
+4. What is the most common type of income recorded?
+- Rationale: This question helps both the user and the business understand patterns in income sources. For the user, seeing which type of income they most frequently receive (e.g., salary, freelance, gifts) can provide awareness and help with budgeting. For the business, identifying common income types can inform personalized recommendations, notifications, or features tailored to typical user behavior. II can even provide information to automate an income that repeats itself. 
+- Implementation: Each income transaction includes a “type” field. The app aggregates all income transactions per type, counts their frequency, and identifies the type that appears most often. This can be visualized as a bar chart or list in the dashboard.
+
 **Type 3 – Features Analysis**
 
-4. How does our feature set compare with competitors most popular functionalities ?
+5. How does our feature set compare with competitors most popular functionalities ?
 
 - Rationale: This question evaluates how Monify’s current features align with the core and advanced functionalities offered by leading personal finance apps like Mint, YNAB, and Simplifi. Understanding these differences helps identify areas of strength (such as manual tracking, savings goals, and financial overviews) and gaps that limit competitiveness. From a product perspective, this analysis guides strategic feature development to enhance user experience and market position.
 
