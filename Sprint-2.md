@@ -48,7 +48,7 @@ e) Authentication → login.
 f) External service → Firebase Firestore.
 
 # Arquitectural Design
-
+## MVVM + Repository Pattern
 **Diagram 1 - Presentation/Data/Firebase Layers**
 
 ![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Arquitectura%20alto%20nivel%20_%20Mermaid%20Chart-2025-10-03-223416.png)
