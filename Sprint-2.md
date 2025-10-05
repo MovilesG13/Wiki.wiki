@@ -34,7 +34,7 @@ The following list shows the business questions that were implemented in this sp
 
 a) Sensor → cámara en notas.
 
-b) Type 2 → categorías de gasto.
+b) Type 2 → progress update of goals
 
 d) Smart feature → progreso dinámico de metas.
 
