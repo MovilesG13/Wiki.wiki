@@ -48,6 +48,17 @@ e) Authentication → login.
 f) External service → Firebase Firestore.
 
 # Arquitectural Design
+
+Monify follows a client–server architecture with two main clients: one developed in Flutter and another in Kotlin.
+Both clients handle the user interface, presentation logic, and local management of temporary data.
+The server is implemented using Firebase, which acts as a Backend-as-a-Service. Firebase manages user authentication, cloud storage, and the database that stores users’ income, expenses, and savings goals.
+Both clients communicate with Firebase through secure APIs, using the corresponding Firebase SDKs for each platform (Flutter SDK and Firebase Android SDK). This ensures a unified integration for services such as:
+Firebase Authentication → for user sign-up and login.
+Cloud Firestore → to store financial records like incomes, expenses, and goals.
+Firebase Storage → to save images or receipts linked to financial transactions.
+
+![](https://github.com/MovilesG13/Wiki/blob/main/Pictures/estuctura.png)
+
 ## MVVM + Repository Pattern
 **Diagram 1 - Presentation/Data/Firebase Layers**
 
