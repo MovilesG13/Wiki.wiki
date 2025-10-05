@@ -55,5 +55,11 @@ f) External service → Firebase Firestore.
 
 This diagram illustrates the overall architecture of the Monify application following the MVVM (Model-View-ViewModel) pattern with Repository abstraction. The Presentation Layer consists of Compose UI screens that observe state from ViewModels, which manage UI state and coordinate business logic. The Data Layer includes repositories that abstract data sources and handle communication with Firebase services. The Firebase Backend layer encompasses Authentication for user management, Cloud Functions for serverless business logic execution (createExpense, createIncome, getMonthlySummary), Firestore Database for persistent data storage, and Cloud Storage for receipt images. This layered architecture ensures separation of concerns, testability, and maintainability by clearly defining responsibilities for each component and establishing unidirectional data flow from the UI through ViewModels to Repositories and finally to Firebase services.
 
+**Diagram 2 -  Database Schema**
+
+![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Data%20model%20(Firestore).png)
+
+This diagram presents the Firestore database schema organized hierarchically by user, demonstrating how data is structured and related within the application. Each authenticated user has a dedicated document under the users collection, containing subcollections for profile information, categories, expenses, incomes, goals, and metrics. The expenses collection stores transaction details including amount, currency, categoryId, optional description and notes, a timestamp field, and critically, a receiptImageUrl field that references the uploaded receipt photo in Cloud Storage. Similarly, the incomes collection maintains income records with source information and timestamps. The goals collection includes progress tracking through a nested subcollection that records percentage completion and delta amounts over time. This schema design ensures data isolation per user, efficient querying capabilities, and proper organization of related data while supporting the application's core features of expense tracking with receipt photos, income management, financial reporting, and savings goal monitoring.
+
 
 
