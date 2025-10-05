@@ -30,9 +30,9 @@ Monify currently includes essential features such as manual expense entry, goal 
 
 1. User authentication screen (login & welcome screens, basic navigation flow).
 2. Expense and income registration (forms to add transactions with category, amount, and date).
-3. Saving goals management (create, view, and track saving goals with progress indicators).
+3. Saving goals management (view, and track saving goals with progress indicators).
 4. Financial overview dashboard (home screen with income, expenses, and balance chart).
-5. Notes screen with camera integration (users can add notes with optional photos taken from the device camera).
+5. Notes screen with camera integration (users can take pictures with device camera to add expenses later).
 6. Bottom navigation menu (Home, Savings, Reports, Profile, Notes).
 7. In-app analytics visualizations (pie charts for spending categories, progress bars for saving goals).
 8. Firebase integration for data storage (expenses, incomes, goals, and user actions stored in Firestore).
