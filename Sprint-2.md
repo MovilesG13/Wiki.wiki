@@ -73,3 +73,8 @@ This sequence diagram details the complete flow for creating an expense with rec
 
 This diagram depicts the architecture of the Reports feature, which aggregates and visualizes expense data through a pie chart distribution by category. The ReportsScreen component observes the ReportsUiState managed by the ReportsViewModel, which contains the list of categories with calculated totals and percentages, along with loading and error states. When initialized, the ViewModel invokes the ExpenseRepository's getMonthlySummary method, which calls the corresponding Cloud Function. This serverless function queries Firestore to aggregate all expenses for the specified month, grouping them by categoryId and calculating totals for each category, as well as overall totals for expenses and income. The aggregated data returns through the repository to the ViewModel, which processes it by calculating percentages, assigning category-specific colors from the app's theme, and sorting categories by amount. The updated state triggers UI recomposition, rendering the PieChart component with visual representation of expense distribution and the CategoryList component showing detailed breakdowns. This architecture exemplifies the MVVM pattern's effectiveness in separating data aggregation logic (backend), presentation logic (ViewModel), and UI rendering (Composables) while leveraging Cloud Functions for efficient server-side data processing.
 
+
+# Ethics Video
+https://youtu.be/sMpanAMeFn4
+
+
