@@ -42,3 +42,5 @@ e) Authentication → login.
 
 f) External service → Firebase Firestore.
 
+# Arquitectural Design
+
