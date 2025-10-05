@@ -17,6 +17,11 @@ The following list shows the business questions that were implemented in this sp
 
 4. How does our feature set compare with competitors most popular functionalities ?
 
+Rationale:
+This question evaluates how Monify’s current features align with the core and advanced functionalities offered by leading personal finance apps like Mint, YNAB, and Simplifi. Understanding these differences helps identify areas of strength (such as manual tracking, savings goals, and financial overviews) and gaps that limit competitiveness. From a product perspective, this analysis guides strategic feature development to enhance user experience and market position.
+
+Implementation:
+Monify currently includes essential features such as manual expense entry, goal tracking, and cloud-based authentication. However, competitors differentiate themselves with automated bank syncing, advanced budgeting, investment and net worth tracking, credit score monitoring, and bill/subscription management. Closing these gaps would involve integrating APIs for financial data aggregation (e.g., Plaid), developing dynamic budgeting tools, and expanding analytics to provide users with a more automated and holistic financial experience.
 
 # Analytic Pipeline
 ![alt](https://github.com/MovilesG13/Wiki/blob/main/Pictures/Pipeline.png)
