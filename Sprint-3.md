@@ -1,4 +1,4 @@
-## Questions
+## Questions Week 10
 
 **3. Storage limitations in the device**
 - Monify App is not a heavy application and does not store large amounts of information locally. This is because our core functionalities do not require utilizing the device's storage, as all reports, notes, and camera functions are managed and secured entirely on the backend (servers). Consequently, there will be no user-generated images or comprehensive reports stored on the device, which significantly minimizes the app's footprint on local memory. The small amount of storage used locally is strictly dedicated to essential configurations, session tokens, and temporary data for synchronization purposes.
