@@ -32,7 +32,15 @@ Once the device reconnects, all pending offline actions are sent to Firebase and
 
 **5. What happens the first time a user opens the app?**
 
-1.User Signs Up: The user creates an account for the first time using Firebase Authentication (e.g., with email and password).2.authOnCreate is Triggered: As soon as the account is created, your backend automatically executes the authOnCreate function.3.User Profile Creation: The function creates a new profile document for the user in the Firestore database. This document is pre-filled with default settings:•displayName: null•currency: "USD"•locale: "en-US"4.Default Categories are Created: To provide a good out-of-the-box experience, the function creates a default set of spending categories for the user, such as "Food", "Transport", "Bills", and "Shopping". This means the user doesn't have to start from a completely blank slate.5.Metrics Document is Initialized: A metrics document is also created to store summary data, with initial values set to zero or null.6.App Loads: The user is then taken to the main screen of the app. Because they have no transactions yet, their balance will be $0, and the "Financial Overview" chart will be empty, waiting for them to log their first income or expense.
+1.User Signs Up: The user creates an account for the first time using Firebase Authentication (e.g., with email and password).
+2.authOnCreate is Triggered: As soon as the account is created, your backend automatically executes the authOnCreate function.
+3.User Profile Creation: The function creates a new profile document for the user in the Firestore database. This document is pre-filled with default settings:
+•displayName: null
+•currency: "USD"
+•locale: "en-US"
+4.Default Categories are Created: To provide a good out-of-the-box experience, the function creates a default set of spending categories for the user, such as "Food", "Transport", "Bills", and "Shopping". This means the user doesn't have to start from a completely blank slate.
+5.Metrics Document is Initialized: A metrics document is also created to store summary data, with initial values set to zero or null.
+6.App Loads: The user is then taken to the main screen of the app. Because they have no transactions yet, their balance will be $0, and the "Financial Overview" chart will be empty, waiting for them to log their first income or expense.
 
 **6. What is the data expiration policy?**
 
