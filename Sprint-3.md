@@ -33,6 +33,7 @@ Once the device reconnects, all pending offline actions are sent to Firebase and
 **5. What happens the first time a user opens the app?**
 
 1.User Signs Up: The user creates an account for the first time using Firebase Authentication (e.g., with email and password).
+
 2.authOnCreate is Triggered: As soon as the account is created, your backend automatically executes the authOnCreate function.
 3.User Profile Creation: The function creates a new profile document for the user in the Firestore database. This document is pre-filled with default settings:
 •displayName: null
