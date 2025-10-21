@@ -54,7 +54,7 @@ Once the device reconnects, all pending offline actions are sent to Firebase and
 
  Data persists in the database as long as the user's account exists. The only way data is removed is if a user is manually deleted from the Firebase Authentication console, which would trigger the deletion of all their associated data in Firestore.
 
-**7 How are you going to detect eventual connectivity events? On demand? With a background service?**
+**7. How are you going to detect eventual connectivity events? On demand? With a background service?**
 
 We will use a hybrid detection strategy combining on-demand checks and a foreground listener, avoiding the need for complex background services.
 
