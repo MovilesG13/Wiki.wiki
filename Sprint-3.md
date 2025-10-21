@@ -53,3 +53,23 @@ Once the device reconnects, all pending offline actions are sent to Firebase and
 **6. What is the data expiration policy?**
 
  Data persists in the database as long as the user's account exists. The only way data is removed is if a user is manually deleted from the Firebase Authentication console, which would trigger the deletion of all their associated data in Firestore.
+
+**7 How are you going to detect eventual connectivity events? On demand? With a background service?
+
+### 7. How are you going to detect eventual connectivity events?
+
+We will use a **hybrid detection strategy** combining **on-demand checks** and a **foreground listener**, avoiding the need for complex background services.
+
+- **Foreground detection (listener):**  
+  While the app is running, it will continuously monitor connectivity changes (e.g., switching between Wi-Fi, mobile data, or offline mode). This allows the interface to react instantly — for example, displaying an “Offline” banner or triggering a data sync once the connection is restored.
+
+- **On-demand verification:**  
+  Before executing any operation that depends on the backend (Firebase read/write), the app performs a quick connectivity check.  
+  - If **online**, the action proceeds normally.  
+  - If **offline**, the action is stored locally in a temporary queue until the connection returns.
+
+- **App resume re-sync:**  
+  When the user reopens the app or it returns to the foreground, the system re-checks connectivity. If the device is back online, any pending offline actions (such as unsynced transactions or goal updates) are automatically sent to Firebase.
+
+This approach is reliable for end users, and efficient in terms of performance and battery usage — ensuring smooth synchronization without relying on continuous background processes.
+
