@@ -56,9 +56,7 @@ Once the device reconnects, all pending offline actions are sent to Firebase and
 
 **7 How are you going to detect eventual connectivity events? On demand? With a background service?
 
-### 7. How are you going to detect eventual connectivity events?
-
-We will use a **hybrid detection strategy** combining **on-demand checks** and a **foreground listener**, avoiding the need for complex background services.
+We will use a hybrid detection strategy combining on-demand checks and a foreground listener, avoiding the need for complex background services.
 
 - **Foreground detection (listener):**  
   While the app is running, it will continuously monitor connectivity changes (e.g., switching between Wi-Fi, mobile data, or offline mode). This allows the interface to react instantly — for example, displaying an “Offline” banner or triggering a data sync once the connection is restored.
