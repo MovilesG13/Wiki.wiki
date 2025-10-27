@@ -71,3 +71,83 @@ We will use a hybrid detection strategy combining on-demand checks and a foregro
 
 This approach is reliable for end users, and efficient in terms of performance and battery usage — ensuring smooth synchronization without relying on continuous background processes.
 
+## Questions Week 12 
+# Performance Points of Failure (PPoF)
+
+### 1. HTTP Requests (Firebase reads/writes)
+- **Location in code:**  
+  Functions calling `FirebaseFirestore.instance.collection('...').get()`, `.add()`, `.update()`, or `.delete()`.  
+  Usually found in files like `firebase_service.dart` or `transactions_repository.dart`.
+- **Thread handling:**  
+  Execute in asynchronous functions (`async/await`) to prevent blocking the UI thread.  
+- **Optimization strategy:**  
+  - Apply caching for frequently accessed user data (e.g., last transactions, goals).  
+  - Use pagination or query limits when loading large lists.  
+  - Handle network connectivity to prevent retry loops when offline.  
+
+---
+
+### 2. Local I/O Access (SharedPreferences or SQLite)
+- **Location in code:**  
+  Reading and writing cached or offline data (e.g., transactions, goals).  
+  Typically handled in `local_storage_service.dart`.
+- **Thread handling:**  
+  Use async functions or a **worker thread (Isolate)** when managing large datasets.  
+- **Optimization strategy:**  
+  - Use `Future` and `await` for async reads/writes.  
+  - Keep cached data small and relevant.  
+  - Implement periodic cache cleanup to reduce I/O overhead.  
+
+---
+
+### 3. Long Tasks Running Locally (Data aggregation or calculations)
+- **Location in code:**  
+  Functions that calculate totals, monthly summaries, or goal progress.  
+  Often located in `analytics_service.dart` or `dashboard_viewmodel.dart`.  
+- **Thread handling:**  
+  Offload heavy computation to a worker thread (Isolate).  
+- **Optimization strategy:**  
+  - Perform incremental or on-demand calculations. 
+  - Cache computed results to avoid recomputation.  
+  - Use micro-optimizations (avoid unnecessary loops or nested calculations).  
+
+---
+
+### 4. Painting Data to Scrollable Lists (UI rendering)
+- **Location in code:**  
+  `ListView.builder`, `FutureBuilder`, or `StreamBuilder` widgets displaying transactions or goals.  
+  Found in files like `transactions_screen.dart` or `goals_screen.dart`.  
+- **Thread handling:**  
+  No background thread needed — handled by Flutter’s main UI thread.  
+- **Optimization strategy:**  
+  - Use `ListView.builder` or lazy loading instead of rendering all widgets at once.  
+  - Minimize widget rebuilds with `const` widgets and state listeners (`ValueListenableBuilder`, `ChangeNotifier`).  
+  - Cache list data locally to reduce rebuilds after scroll.  
+
+---
+
+### 5. Bitmaps and Image Rendering (User profile or goal icons)
+- **Location in code:**  
+  Image rendering using `Image.network`, `AssetImage`, or `FileImage` (e.g., user profile, category icons).  
+- **Thread handling:**  
+  Handled internally by Flutter’s rendering engine — no manual thread required.  
+- **Optimization strategy:**  
+  - Use `cached_network_image` package to cache online images.  
+  - Prefer SVGs or compressed assets to minimize memory usage.  
+  - Dispose or clear image cache when leaving heavy UI screens.  
+
+---
+
+### 6. Camera and Picture Capture Function
+- **Location in code:**  
+  Functions using the `camera` or `image_picker` package (e.g., when capturing a receipt or goal photo).  
+  Usually in `camera_service.dart` or a widget like `AddReceiptScreen.dart`.  
+- **Thread handling:**  
+  Should be async to manage camera lifecycle properly.  
+- **Optimization strategy:** 
+  - Ensure the camera controller is disposed when leaving the screen to prevent memory leaks.  
+  - Run photo capture and compression asynchronously using a Future.  
+  - Limit resolution or use image compression to save memory.  
+  - Keep UI responsive by not blocking the main thread during photo processing.  
+
+
