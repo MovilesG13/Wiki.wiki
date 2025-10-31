@@ -56,6 +56,8 @@ The Finance App allows users to register their daily expenses and visualize spen
 Amalia Carbonell 
 ### Functionalities delivered 
 ### Business questions 
+- When was the last time the user registered income or expenses?
+
 ### Eventual connectivity strategies
 ### Local storage strategies 
 ### Multi-threading strategies 
