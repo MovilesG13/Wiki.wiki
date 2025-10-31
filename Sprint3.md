@@ -136,3 +136,5 @@ Cached images expire after 30 days and are reused to minimize bandwidth. Note ph
 Offline queues for transactions and notes act as temporal data caches.
 Ensures UI availability and reduces network dependency.
 
+## Ethics Video 
+https://youtu.be/U7fE--noPSU
