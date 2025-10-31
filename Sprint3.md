@@ -52,8 +52,11 @@ The Finance App allows users to register their daily expenses and visualize spen
 **Sebastian Ramirez**
 - When was the last time the user registered income or expenses?
 
+**Amalia Carbonell**
+- When was the last time the user registered income or expenses?
+
 ## 4 Functionalities 
-Amalia Carbonell 
+## Amalia Carbonell 
 ### Functionalities delivered 
 Features implemented in sprint 2
 1. Home Page 
@@ -66,13 +69,70 @@ Features implemented in sprint 2
 8. Firebase connection only for income and saving goals 
 
 Features implemented in sprint 3 
+1. time since last transaction 
+2. detection of connection lost in all screens
+3. Offline-First Architecture: All forms (income, expenses, notes) work offline with queued sync once connectivity is restored.
+4. Image upload to firebase storage 
+5. preferred preferences of dark mode
+6. User set preferred name 
+7. User can change currency 
+8. Notes screen , images appear like a list
+9. Multithreading for smart insights 
+10. local storage con SQLite (queue offline) and Hive (user preferences).
 
 
 
 ### Business questions 
 - When was the last time the user registered income or expenses?
+Rationale: 
+
+Tracking the last recorded transaction helps measure user engagement and usage frequency.
+It improves user experience by showing recent activity and giving temporal context for financial decisions.
+From a business perspective, it supports activity analytics and inactive user detection.
+Technically, it demonstrates real-time tracking and enables efficient debugging and auditing.
+
+Implementation:
+
+The data comes from TransactionService.userMovementsStream(), which streams all user transactions from Firestore, ordered by createdAt.
+A background isolate computes the most recent timestamp without blocking the UI.
+The result is displayed in the Smart Insights section as a relative time (“3 hours ago”, “2 days ago”, etc.).
+It updates automatically when new transactions arrive or when offline data is synchronized.
+If no transactions exist, the element remains hidden.
 
 ### Eventual connectivity strategies
+- Strategy: Offline-first with write-behind queue and connectivity monitoring.
+Implemented with connectivity_plus and a custom ConnectivityService.
+Provides a real-time Stream<bool> to all views to detect online/offline changes.
+- When offline: data is stored locally in SQLite queues.
+- When back online: all pending transactions and notes sync automatically.
+- Temporary banner appears when offline (auto-dismisses after 10s). Ensures full usability without internet and automatic data consistency restoration.
+
 ### Local storage strategies 
+
+1. SQLite (Relational DB):
+Used for offline transaction and note queues (sqflite).
+Data persists locally and syncs sequentially once online.
+Manages offline queues for transactions and photos. Stores pending data while offline and syncs automatically when online.
+2. Hive (Key-Value DB):
+Stores user-specific preferences like currency, display name, and notifications.
+3. SharedPreferences:
+Stores global settings like dark mode and theme choice.
+4. Local Files:
+Images are saved in the gallery and cached locally using flutter_cache_manager.
+
 ### Multi-threading strategies 
+- Future + async/await: Used for Firebase and DB operations. In the app, used for saving transactions, uploading photos, and reading user preferences. The interface stays responsive while waiting for operations to finish.
+- Future with Handlers (.then()): Used to trigger callbacks after saving data, display confirmations, and handle errors.
+- Future + Handlers + async/await:Used for multi-step processes (e.g., read goal → update → record expense) with improved readability and sequence control.
+- Streams: Keeps balances, transactions, and savings goals updated automatically when Firebase data changes, without refreshing manually.
+- Isolates: Used in Smart Insights to calculate analytics in background threads. It calculates the last 5 transactions. 
+
 ### Caching strategies 
+
+- Image Caching:
+Implemented with flutter_cache_manager for offline access to photos.
+Cached images expire after 30 days and are reused to minimize bandwidth. Note photos are downloaded once, then displayed instantly even offline, improving speed and user experience.
+- Data Caching:
+Offline queues for transactions and notes act as temporal data caches.
+Ensures UI availability and reduces network dependency.
+
