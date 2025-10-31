@@ -55,6 +55,20 @@ The Finance App allows users to register their daily expenses and visualize spen
 ## 4 Functionalities 
 Amalia Carbonell 
 ### Functionalities delivered 
+Features implemented in sprint 2
+1. Home Page 
+2. Income, expenses, Balance graph 
+3. Goal creation and management (view, and track saving goals with progress indicators).
+4. Financial overview dashboard (home screen with income, expenses, and balance chart).
+5. Notes screen with camera integration (users can take pictures with device camera to add expenses later).
+6. Bottom navigation menu (Home, Savings, Reports, Profile, Notes).
+7. Smart feature--> spending insights 
+8. Firebase connection only for income and saving goals 
+
+Features implemented in sprint 3 
+
+
+
 ### Business questions 
 - When was the last time the user registered income or expenses?
 
