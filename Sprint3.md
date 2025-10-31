@@ -48,7 +48,9 @@ The Finance App allows users to register their daily expenses and visualize spen
 | Internet restored | Pending data synced to Firebase → “Data synced” message shown |
 | Network unstable | Retries writes up to 3 times → moves to pending queue if still failing |
 
-## 3. Business Questions 
+## 3. Business Questions implemented
+**Sebastian Ramirez**
+- When was the last time the user registered income or expenses?
 
 ## 4 Functionalities 
 Amalia Carbonell 
