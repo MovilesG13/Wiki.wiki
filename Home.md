@@ -23,4 +23,4 @@ Entregables Semanales
 
 ## Sprint 3 
 Entregables Semanales
-- [Questions](https://github.com/MovilesG13/Wiki/wiki/Sprint-3#questions-week-10)
+- [Questions](https://github.com/MovilesG13/Wiki/wiki/Class-Activities)
