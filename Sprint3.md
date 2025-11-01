@@ -80,6 +80,52 @@ Features implemented in sprint 3
 9. Multithreading for smart insights 
 10. local storage con SQLite (queue offline) and Hive (user preferences).
 
+Here is a brief summary of your project's strategies.
+
+## Sebastian Ramirez
+### Functionalities Management
+
+---
+
+## 1. Multi-threading & Concurrency
+
+Your app uses **Kotlin Coroutines** as its modern concurrency strategy.
+
+* **How:** Operations that take time (network calls to Firebase, database queries) are launched inside a `viewModelScope.launch { ... }` block in your ViewModels (like `LoginViewModel` and `HomeViewModel`).
+* **Why:** This runs the code on a **background thread**, preventing the UI from freezing. It uses `suspend` functions (like in your Repositories) and `try/catch` blocks to manage async success or failure.
+
+---
+
+## 2. Local Storage (Caching)
+
+Your app uses the **Room Database** (`AppDatabase.kt`) as its local storage, or "cache."
+
+* **How:** You have Data Access Objects (DAOs) like `PendingExpenseDao`, `PendingIncomeDao`, and `SyncedTransactionDao` that define how to read/write data.
+* **Why:** This makes your app **offline-first**. It can read and write data even with no internet, making the app feel fast and reliable.
+
+---
+
+## 3. Caching & Connectivity Strategy
+
+Your app uses a smart **"Offline-First"** model combined with background synchronization.
+
+### Login
+* **Connectivity:** `LoginViewModel` uses `ConnectivityObserver` to check the network. It disables the login/signup buttons and shows an "Offline" banner if there is no connection.
+* **Storage:** `TokenManager` locally saves the user's auth token to keep them logged in between app launches.
+
+### Transactions (Add Expense/Income)
+* **Connectivity:** The UI checks for a connection to enable/disable the "Save" button.
+* **Caching (Offline-First):** When you save a new transaction, it is **saved locally** to the `PendingExpenseDao` or `PendingIncomeDao` immediately. This is very fast.
+* **Concurrency:** A `SyncWorker` (background job) is likely responsible for observing the network and uploading these "pending" transactions to Firebase automatically when the phone is online.
+
+### Home
+* **Connectivity:** The `HomeViewModel` calls remote Firebase functions (`getProfileName`, `getMonthlySummary`) to get the latest summary.
+* **Caching:** The `HomeRepository` then **combines** this remote data with *all* local data (from `SyncedTransactionDao`, `PendingExpenseDao`, etc.) to build the complete list of weekly transactions. This ensures the user sees both their old and new (pending) items.
+
+---
+
+# Sebastian Ramirez
+# Strategy Management
 
 
 ### Business questions 
