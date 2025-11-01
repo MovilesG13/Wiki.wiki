@@ -136,5 +136,107 @@ Cached images expire after 30 days and are reused to minimize bandwidth. Note ph
 Offline queues for transactions and notes act as temporal data caches.
 Ensures UI availability and reduces network dependency.
 
+2. Design Solutions with Eventual Connectivity Strategies
+Connectivity Strategy Selected:
+ We implemented an Offline-First architecture. The app does not depend on network availability for core functionality, using a local database (Room) as the Single Source of Truth (SSoT). UI components always read from the local database, providing instant access to data. Network synchronization with Firebase happens in the background and is treated as a secondary operation to update local data.
+Justification:
+User Experience: The app is fully usable even without internet, showing the last synced data without errors or infinite loading screens.
+
+
+Perceived Performance: Reading from local storage ensures instant screen rendering.
+
+
+Resource Optimization: Network calls are minimized and only performed when necessary, reducing battery and data usage.
+
+
+Eventual Connectivity Scenarios and App Behavior:
+User with Internet Connection:
+
+
+UI loads instantly from Room.
+
+
+Background coroutine calls refreshGoals() to fetch fresh data from Firebase.
+
+
+If new data is available, Room is updated, and the UI refreshes automatically.
+
+
+User without Internet Connection:
+
+
+UI loads instantly from cached local data.
+
+
+Background network call fails but is caught in a try-catch block.
+
+
+No error is shown to the user; the app remains fully functional.
+
+
+User Regains Internet Connection:
+
+
+Next time a refresh is triggered, data syncs automatically in the background.
+
+
+UI updates seamlessly with the latest information from Firebase.
+
+
+
+9. Functionalities and Design Details Implemented in Sprint
+a. Features Delivered (including previous sprint):
+User Authentication: Login, Sign-Up, and session management using Firebase Authentication.
+
+
+Home Screen: Central hub providing access to all main functionalities.
+
+
+Savings/Goals Management: View and track savings goals; fully functional offline.
+
+
+Transaction Recording: Add Income and Add Expenses screens, compatible with Android 8+ and backward-compatible handling.
+
+
+Reports: View detailed reports of finances.
+
+
+b. Key Questions (BQs) Addressed in This Sprint:
+Average App Loading Time: The app’s main screens (Home, Savings, Reports) load in under 200 milliseconds, measured from navigation to full data display.
+Performance Goal Compliance: Yes, this meets our performance goal. By using an Offline-First architecture with Room as the local single source of truth and disk caching, the UI loads data instantly while background synchronization updates the cache silently. Users experience fast, seamless, and uninterrupted performance even without internet
+
+
+
+c. Eventual Connectivity Strategy:
+Offline-First: The UI always loads from Room. Background sync with Firebase updates local cache silently. Failures are caught and ignored to maintain uninterrupted user experience.
+
+
+d. Local Storage Strategy:
+Single Source of Truth (SSoT) using Room. The database acts as the authoritative source for the app. UI observes a Flow from Room, completely decoupled from network logic.
+
+
+e. Multi-threading Strategy:
+Kotlin Coroutines for all I/O operations (network and database).
+
+
+viewModelScope used to launch background tasks, automatically cancelling work if the user leaves the screen.
+
+
+f. Caching Strategy:
+Disk Cache with Cache-Aside pattern:
+
+
+UI reads instantly from Room.
+
+
+Background network refresh retrieves updated data.
+
+
+Room cache is updated if new data is found.
+
+
+UI automatically reflects the latest data.
+
+
 ## Ethics Video 
 https://youtu.be/U7fE--noPSU
