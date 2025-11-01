@@ -89,7 +89,7 @@ Here is a brief summary of your project's strategies.
 
 ## 1. Multi-threading & Concurrency
 
-Your app uses **Kotlin Coroutines** as its modern concurrency strategy.
+The app uses **Kotlin Coroutines** as its modern concurrency strategy.
 
 * **How:** Operations that take time (network calls to Firebase, database queries) are launched inside a `viewModelScope.launch { ... }` block in your ViewModels (like `LoginViewModel` and `HomeViewModel`).
 * **Why:** This runs the code on a **background thread**, preventing the UI from freezing. It uses `suspend` functions (like in your Repositories) and `try/catch` blocks to manage async success or failure.
@@ -98,16 +98,16 @@ Your app uses **Kotlin Coroutines** as its modern concurrency strategy.
 
 ## 2. Local Storage (Caching)
 
-Your app uses the **Room Database** (`AppDatabase.kt`) as its local storage, or "cache."
+The app uses the **Room Database** (`AppDatabase.kt`) as its local storage, or "cache."
 
-* **How:** You have Data Access Objects (DAOs) like `PendingExpenseDao`, `PendingIncomeDao`, and `SyncedTransactionDao` that define how to read/write data.
-* **Why:** This makes your app **offline-first**. It can read and write data even with no internet, making the app feel fast and reliable.
+* **How:** The app have Data Access Objects (DAOs) like `PendingExpenseDao`, `PendingIncomeDao`, and `SyncedTransactionDao` that define how to read/write data.
+* **Why:** This makes the app **offline-first**. It can read and write data even with no internet, making the app feel fast and reliable.
 
 ---
 
 ## 3. Caching & Connectivity Strategy
 
-Your app uses a smart **"Offline-First"** model combined with background synchronization.
+The app uses a smart **"Offline-First"** model combined with background synchronization.
 
 ### Login
 * **Connectivity:** `LoginViewModel` uses `ConnectivityObserver` to check the network. It disables the login/signup buttons and shows an "Offline" banner if there is no connection.
