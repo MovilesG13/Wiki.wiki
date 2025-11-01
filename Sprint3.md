@@ -122,10 +122,6 @@ Your app uses a smart **"Offline-First"** model combined with background synchro
 * **Connectivity:** The `HomeViewModel` calls remote Firebase functions (`getProfileName`, `getMonthlySummary`) to get the latest summary.
 * **Caching:** The `HomeRepository` then **combines** this remote data with *all* local data (from `SyncedTransactionDao`, `PendingExpenseDao`, etc.) to build the complete list of weekly transactions. This ensures the user sees both their old and new (pending) items.
 
----
-
-# Sebastian Ramirez
-# Strategy Management
 
 
 ### Business questions 
