@@ -136,7 +136,7 @@ Cached images expire after 30 days and are reused to minimize bandwidth. Note ph
 Offline queues for transactions and notes act as temporal data caches.
 Ensures UI availability and reduces network dependency.
 
-##2. Design Solutions with Eventual Connectivity Strategies (Ali)##
+##2. **Design Solutions with Eventual Connectivity Strategies (Ali)**
 Connectivity Strategy Selected:
  We implemented an Offline-First architecture. The app does not depend on network availability for core functionality, using a local database (Room) as the Single Source of Truth (SSoT). UI components always read from the local database, providing instant access to data. Network synchronization with Firebase happens in the background and is treated as a secondary operation to update local data.
 Justification:
