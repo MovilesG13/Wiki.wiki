@@ -336,3 +336,7 @@ UI automatically reflects the latest data.
 
 ## Ethics Video 
 https://youtu.be/U7fE--noPSU
+
+Flutter ipa 
+desarrollamos la aplicación en flutter pero fue probada únicamente en iPhone entonces se sube este archivo. 
+[ipa](https://github.com/MovilesG13/Wiki/blob/main/archivoFlutter/Runner_unsigned.ipa)
