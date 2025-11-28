@@ -139,6 +139,66 @@ Here is a brief summary of your project's strategies.
 ## Sebastian Ramirez
 ### Functionalities Management
 
+**Features implemented in Sprint 2**
+1. **Home Page:** Central hub for navigation and summary.
+2. **Financial Balance:** Real-time tracking of Income, Expenses, and Goals.
+3. **Goal Management:** Creation, visualization, and progress tracking for saving goals.
+4. **Financial Overview Dashboard:** dedicated reports screen displaying detailed expense analytics.
+5. **Camera Integration:** Feature allowing users to capture receipt images via the device camera for expense validation.
+6. **Navigation:** Bottom navigation menu implementation (Home, Goals, Reports, Profile).
+7. **Cloud Connectivity:** Firebase integration restricted to income, expenses, and goals data.
+
+**Features implemented in Sprint 3**
+1. **Time Since Last Transaction:** Logic to calculate and display the time elapsed since the last offline activity.
+2. **Connectivity Monitoring:** Real-time detection of connection loss across all application screens.
+3. **Offline-First Architecture:** Enabled offline functionality for all forms (Income, Expenses, Home) with a queued synchronization system once connectivity is restored.
+4. **Cloud Storage:** Image upload capability to Firebase Storage.
+5. **Image Caching:** Local caching strategy for transaction photos.
+6. **Async Home Page:** Management of the Home Page using multi-threading asynchronous implementation.
+7. **Local Persistence:** Implementation of Room Database for storing offline transactions.
+
+### Business questions
+- **When was the last time the user registered income or expenses?**
+
+**Rationale:**
+Tracking the last recorded transaction ensures traceability of the user's financial activity and offers transparency regarding their habits. From a business perspective, this metric is essential to analyze user engagement, track activity frequency, and evaluate the overall performance of the product idea.
+
+**Implementation:**
+The timestamp is derived from the `SyncWorker`, which is triggered by the Home Page. When initiated, the `SyncWorker` is responsible for uploading all offline transactions stored in the local Room database and synchronizing them with Firestore. To ensure data consistency, every transaction in both Firestore and local storage utilizes a precise timestamp (`ts`).
+
+### Eventual connectivity strategies
+- **Offline Monitoring:** Managed by a custom `ConnectivityObserver` that tracks network status across all screens.
+- **Local Persistence:** When offline, data is automatically stored in the local database.
+- **Auto-Sync:** Upon restoring connectivity, all pending transactions and goals are synchronized automatically in the background.
+- **User Feedback:** A temporary banner appears when the device goes offline, ensuring the user is aware of the state while maintaining full app usability.
+
+### Local storage strategies
+
+1. **Room (Relational DB):**
+   Used to manage offline transactions. It acts as a reliable queue for data waiting to be synchronized with the cloud.
+2. **Local Files:**
+   Used to save receipt images from the gallery and cache them locally, ensuring media accessibility even without an internet connection.
+
+### Multi-threading strategies applied to TransactionSyncWorker
+
+- **Coroutines + Suspend Functions:**
+  Used inside the `doWork()` method to handle high-latency I/O operations without blocking the thread. Specifically applied when calling `expenseRepo.uploadReceiptImage(uri)` and `expenseRepo.createExpense(...)`. The worker suspends execution while waiting for the image to upload to Firebase Storage and the data to reach Firestore, keeping the system efficient while waiting for the network response.
+
+- **Try-Catch + Result Strategy:**
+  Used to ensure the stability of the synchronization process. Each transaction is wrapped in a `try-catch` block; if a specific expense fails to sync (e.g., due to a corrupted image), the error is caught, logged, and the `incrementSyncAttempts` function is triggered locally. This ensures that a single failed item does not crash the entire batch process.
+
+- **Sequential Dependency Chain:**
+  Used for critical "Data Integrity" logic. We implement a strict sequential flow using multiple `await` (suspend) calls:
+  1. Await Image Upload → Get URL.
+  2. Await Firestore Creation (using the URL from step 1).
+  3. Await Room Database Update (move from pending to synced).
+  This chaining guarantees that a transaction is never confirmed locally until we have successfully received the confirmation and the image URL from the cloud.
+
+### Caching strategies
+
+- **Reports Caching:**
+  Ensures that when the user is offline or accesses the section again, they can consult their categorical transaction history instantly. This strategy significantly improves user experience by reducing load times and network dependency.
+
 ---
 
 ## 1. Multi-threading & Concurrency
