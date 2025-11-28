@@ -237,61 +237,6 @@ The app uses a smart **"Offline-First"** model combined with background synchron
 * **Caching:** The `HomeRepository` then **combines** this remote data with *all* local data (from `SyncedTransactionDao`, `PendingExpenseDao`, etc.) to build the complete list of weekly transactions. This ensures the user sees both their old and new (pending) items.
 
 
-
-### Business questions 
-- When was the last time the user registered income or expenses?
-Rationale: 
-
-Tracking the last recorded transaction helps measure user engagement and usage frequency.
-It improves user experience by showing recent activity and giving temporal context for financial decisions.
-From a business perspective, it supports activity analytics and inactive user detection.
-Technically, it demonstrates real-time tracking and enables efficient debugging and auditing.
-
-Implementation:
-
-The data comes from TransactionService.userMovementsStream(), which streams all user transactions from Firestore, ordered by createdAt.
-A background isolate computes the most recent timestamp without blocking the UI.
-The result is displayed in the Smart Insights section as a relative time (“3 hours ago”, “2 days ago”, etc.).
-It updates automatically when new transactions arrive or when offline data is synchronized.
-If no transactions exist, the element remains hidden.
-
-### Eventual connectivity strategies
-- Strategy: Offline-first with write-behind queue and connectivity monitoring.
-Implemented with connectivity_plus and a custom ConnectivityService.
-Provides a real-time Stream<bool> to all views to detect online/offline changes.
-- When offline: data is stored locally in SQLite queues.
-- When back online: all pending transactions and notes sync automatically.
-- Temporary banner appears when offline (auto-dismisses after 10s). Ensures full usability without internet and automatic data consistency restoration.
-
-### Local storage strategies 
-
-1. SQLite (Relational DB):
-Used for offline transaction and note queues (sqflite).
-Data persists locally and syncs sequentially once online.
-Manages offline queues for transactions and photos. Stores pending data while offline and syncs automatically when online.
-2. Hive (Key-Value DB):
-Stores user-specific preferences like currency, display name, and notifications.
-3. SharedPreferences:
-Stores global settings like dark mode and theme choice.
-4. Local Files:
-Images are saved in the gallery and cached locally using flutter_cache_manager.
-
-### Multi-threading strategies 
-- Future + async/await: Used for Firebase and DB operations. In the app, used for saving transactions, uploading photos, and reading user preferences. The interface stays responsive while waiting for operations to finish.
-- Future with Handlers (.then()): Used to trigger callbacks after saving data, display confirmations, and handle errors.
-- Future + Handlers + async/await:Used for multi-step processes (e.g., read goal → update → record expense) with improved readability and sequence control.
-- Streams: Keeps balances, transactions, and savings goals updated automatically when Firebase data changes, without refreshing manually.
-- Isolates: Used in Smart Insights to calculate analytics in background threads. It calculates the last 5 transactions. 
-
-### Caching strategies 
-
-- Image Caching:
-Implemented with flutter_cache_manager for offline access to photos.
-Cached images expire after 30 days and are reused to minimize bandwidth. Note photos are downloaded once, then displayed instantly even offline, improving speed and user experience.
-- Data Caching:
-Offline queues for transactions and notes act as temporal data caches.
-Ensures UI availability and reduces network dependency.
-
 ## **2. Design Solutions with Eventual Connectivity Strategies (Ali)**
 Connectivity Strategy Selected:
  We implemented an Offline-First architecture. The app does not depend on network availability for core functionality, using a local database (Room) as the Single Source of Truth (SSoT). UI components always read from the local database, providing instant access to data. Network synchronization with Firebase happens in the background and is treated as a secondary operation to update local data.
