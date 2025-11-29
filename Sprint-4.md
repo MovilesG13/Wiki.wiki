@@ -59,4 +59,70 @@ By addressing these business questions and implementing the features that suppor
 
 ## Sebastian Ramirez
 
+## Functionalities Delivered
+
+**Features implemented in Sprint 4**
+
+1.  **User Profile & Preferences:**
+    * Profile view to edit basic information.
+    * User can set a preferred display name.
+    * User can change the currency symbol.
+    * **Theme Management:** Implementation of Night/Light mode.
+    * **Persistence:** Storage of user preferences using **Jetpack DataStore** (Kotlin) and basic info in **Room**.
+
+2.  **Advanced Reports Module:**
+    * **Tab Layout Navigation:** Separation of financial data into "Categories" and "Trends".
+    * **Categories Tab:** Monthly summary with a Pie Chart distribution and detailed list.
+    * **Trends Tab:** Line graph displaying a **6-month historical comparison** of expenses.
+    * **Smart Financial Insights:** Automatic generation of financial advice based on the user's spending habits (e.g., comparisons with the previous month, average spending alerts).
+
+3.  **Offline-First & Connectivity:**
+    * Full offline support for the Reports screen.
+    * Connectivity Observer integration to detect network changes in real-time.
+
+### Business Questions
+* **Which app features are underused by users?**
+
+**Rationale:**
+Tracking which app features are underused is critical to analyzing the relevance of new developments (specifically the new "Trends" tab). Responding to these questions allows for data-driven product decisions, potentially reducing maintenance costs if a new feature does not achieve expected engagement results.
+
+**Implementation Strategy:**
+This feature is implemented using **Firebase Analytics**. We integrate analytic counters to track screen views and interactions:
+* `screen_view`: Triggered when the user switches between the "Categories" and "Trends" tabs.
+* By comparing the traffic volume between the default view (Categories) and the new feature (Trends), we can determine the adoption rate.
+
+### Eventual Connectivity Strategies
+
+* **Strategy:** Offline-first architecture for User Profile and Reports.
+* **Profile Consistency:** Profile configurations are stored in **Local Storage**. If the user changes their info while offline, it is saved locally immediately and synced when the connection is restored.
+* **Reports Hybrid Sync:**
+    * **Offline:** The app displays data from the local Room database (Pending + Cached Synced transactions).
+    * **Online:** When connectivity is restored, the `ReportsViewModel` automatically fetches fresh data from Firebase Cloud Functions and merges it with local pending transactions to update the charts without manual refreshing.
+* **User Feedback:** A temporary red banner appears to notify the user of offline activity, ensuring transparency regarding data currency.
+
+### Local Storage Strategies
+
+1.  **Room Database:**
+    * Used to store the `PendingTransactions` queue and cache the `SyncedTransactions` history.
+    * Acts as the single source of truth for the offline mode in the Reports screen.
+2.  **Jetpack DataStore (Preferences):**
+    * Used to store lightweight user preferences such as **Theme Choice** (Dark/Light) and **Currency**, replacing the older SharedPreferences for a more asynchronous and type-safe approach.
+
+### Multi-threading Strategies
+
+* **Parallel Data Fetching (Tendency Screen):**
+    * The Tendency feature utilizes **Kotlin Coroutines with `async/await`** to perform parallel network requests.
+    * **Process:** The `ReportsViewModel` triggers **6 simultaneous calls** to the backend—one for each of the last 6 months—inside `Dispatchers.IO`.
+    * **Benefit:** This "Scatter-Gather" pattern significantly reduces loading time compared to sequential fetching, providing a smooth user experience even when processing heavy historical data.
+* **Background Calculation:** Complex aggregations (merging Offline Room data + Online Firebase data) are offloaded to `Dispatchers.Default` to prevent UI freezing (ANR).
+
+### Caching Strategies
+
+* **Hybrid Data Merging (Read-Through):**
+    The app implements a robust merging strategy. When displaying reports:
+    1.  It instantly loads available data from the Local Database.
+    2.  It fetches fresh data from the Cloud (if online).
+    3.  It intelligently **merges both sources** (Cloud History + Local Pending) to display the most up-to-date financial snapshot.
+* **View State Caching:** The Line Chart and Insights data are retained in the `TrendsUiState`. This ensures that data persists during configuration changes (like switching tabs or screen rotation) without triggering unnecessary network calls.
+
 ## Ali Cifci
