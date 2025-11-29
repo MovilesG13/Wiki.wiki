@@ -204,7 +204,7 @@ View State Caching: The Line Chart and Insights data are retained in the TrendsU
 
 ## Ali Cifci
 
-2. Value Proposition 
+### 2. Value Proposition 
 
 Our Value Proposition
 "Monify: Your Intelligent Financial Companion for Offline-First Money Management"
@@ -248,7 +248,7 @@ Technical Performance Data:
 - Crash/freeze locations
 - Network connectivity patterns
 - Memory/CPU usage metrics
-3. Micro-Optimization Strategies 
+### 3. Micro-Optimization Strategies 
 Optimization 1: Lazy Loading Implementation
 Problem Identified
 Before Optimization: The Goals screen loaded all goal items into memory simultaneously, causing excessive memory allocations and poor scroll performance.
