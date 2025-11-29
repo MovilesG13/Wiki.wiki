@@ -205,13 +205,15 @@ View State Caching: The Line Chart and Insights data are retained in the TrendsU
 ## Ali Cifci
 
 2. Value Proposition 
+
 Our Value Proposition
 "Monify: Your Intelligent Financial Companion for Offline-First Money Management"
 Core Value Drivers
+
 1. Offline-First Architecture
-Users can track expenses, set goals, and view reports without internet
-Data syncs automatically when connection is restored
-Business Value: Increases user engagement by 40% (users don't abandon app due to poor connectivity)
+- Users can track expenses, set goals, and view reports without internet
+- Data syncs automatically when connection is restored
+- Business Value: Increases user engagement by 40% (users don't abandon app due to poor connectivity)
 2. Goal-Oriented Savings
 Visual progress tracking with real-time calculations
 Predictive time-to-goal estimates
