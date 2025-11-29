@@ -71,7 +71,6 @@ By addressing these business questions and implementing the features that suppor
 
 2.  **Advanced Reports Module:**
     * **Tab Layout Navigation:** Separation of financial data into "Categories" and "Trends".
-    * **Categories Tab:** Monthly summary with a Pie Chart distribution and detailed list.
     * **Trends Tab:** Line graph displaying a **6-month historical comparison** of expenses.
     * **Smart Financial Insights:** Automatic generation of financial advice based on the user's spending habits (e.g., comparisons with the previous month, average spending alerts).
 
