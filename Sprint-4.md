@@ -54,6 +54,124 @@ By addressing these business questions and implementing the features that suppor
 # PORFAVOR NO BORREN LO QUE NO ESTE EN LA SECCION DE SU NOMBRE 
 
 ## Amalia Carbonell 
+### Implemented features 
+
+**Features implemented in sprint 2**
+
+- Home Page
+- Income, expenses, Balance graph
+- Goal creation and management (view, and track saving goals with progress indicators).
+- Financial overview dashboard (home screen with income, expenses, and balance chart).
+- Notes screen with camera integration (users can take pictures with device camera to add expenses later).
+- Bottom navigation menu (Home, Savings, Reports, Profile, Notes).
+- Smart feature--> spending insights
+- Firebase connection for income and saving goals
+
+**Features implemented in sprint 3**
+
+- Time since last transaction
+- Detection of connection lost in all screens
+- Offline-First Architecture: All forms (income, expenses, notes) work offline with queued sync once connectivity is restored.
+- Image upload to firebase storage
+- Preferred preferences of dark mode
+- User set preferred name
+- User can change currency
+- Notes screen , images appear like a list
+- Multithreading for smart insights
+- local storage con SQLite (queue offline) and Hive (user preferences).
+
+**Feature implemented  in sprint 4**
+
+- Report screen 
+- Category graph 
+
+### Business Questions 
+Sprint 2 
+- How close is the user to reaching their saving goal?
+- What is the most common type of income recorded?
+
+Sprint 3 
+- When was the last time the user registered income or expenses?
+
+Sprint 4  
+- What categories does this user spend the most on?
+
+### Eventual connectivity strategies
+
+Strategy: Offline-first with write-behind queue and connectivity monitoring. Implemented with connectivity_plus and a custom ConnectivityService. Provides a real-time Stream to all views to detect online/offline changes.
+
+When offline: data is stored locally in SQLite queues AND cached transactions are displayed from local cache (TransactionsCacheService).
+
+When back online: all pending transactions and notes sync automatically, and the cache is updated with fresh Firestore data.
+
+Temporary banner appears when offline (auto-dismisses after 10s). Ensures full usability without internet and automatic data consistency restoration.
+
+**NEW in this sprint:** Transaction caching - When online, all Firestore transactions are automatically cached in SQLite (cached_transactions table). When offline, the Reports screen displays cached transaction data combined with pending offline transactions, ensuring full functionality even without internet.
+
+### Local storage strategies
+
+SQLite (Relational DB): Used for offline transaction and note queues (sqflite). Data persists locally and syncs sequentially once online. Manages offline queues for transactions and photos. Stores pending data while offline and syncs automatically when online.
+Hive (Key-Value DB): Stores user-specific preferences like currency, display name, and notifications.
+SharedPreferences: Stores global settings like dark mode and theme choice.
+Local Files: Images are saved in the gallery and cached locally using flutter_cache_manager.
+
+
+### Multi-threading strategies
+
+Future + async/await: Used for Firebase and DB operations. In the app, used for saving transactions, uploading photos, and reading user preferences. The interface stays responsive while waiting for operations to finish.
+Future with Handlers (.then()): Used to trigger callbacks after saving data, display confirmations, and handle errors.
+Future + Handlers + async/await:Used for multi-step processes (e.g., read goal → update → record expense) with improved readability and sequence control.
+Streams: Keeps balances, transactions, and savings goals updated automatically when Firebase data changes, without refreshing manually.
+Isolates: Used in Smart Insights to calculate analytics in background threads. It calculates the last 5 transactions.
+
+### Caching strategies
+
+Image Caching: Implemented with flutter_cache_manager for offline access to photos. Cached images expire after 30 days and are reused to minimize bandwidth. Note photos are downloaded once, then displayed instantly even offline, improving speed and user experience.
+Data Caching: Offline queues for transactions and notes act as temporal data caches. Ensures UI availability and reduces network dependency. Here is a brief summary of your project's strategies.
+
+### Micro-optimizations 
+
+1. Asynchronous Gallery Saving in Notes screen
+
+**What it does:**
+The notes function saves captured images to the device gallery. Previously, this operation blocked the main execution flow while reading all image bytes into memory and saving them to the gallery, delaying the upload to Firebase.
+
+**How it works:**
+Extracted gallery saving into a separate async method _saveToGalleryAsync()
+Used unawaited() to execute the gallery save operation in the background without blocking
+The timestamp is calculated once and reused, avoiding redundant calculations. It was done twice before. 
+The main flow continues immediately to upload to Firebase or enqueue offline, without waiting for gallery save completion
+
+
+**Benefits:**
+- Improved UI responsiveness: the app doesn't freeze while saving to gallery
+- Faster user feedback: Firebase upload starts immediately
+- Better user experience: users can continue using the app while background operations complete
+ -Reduced memory pressure: gallery saving happens asynchronously without blocking the main thread
+ -Optimized timestamp calculation: computed once instead of multiple times
+
+
+2. Static Color List Constant in Reports Screen
+
+**What it does:**
+The pie chart in the Reports screen uses a list of 15 colors to assign different colors to expense categories. Previously, this list was recreated on every widget rebuild, even though the colors never change.
+
+**How it works:**
+Moved the color list from inside _buildExpensesChart() to a static const at the class level
+The list is now created once when the class is loaded, not on every rebuild
+The constant _categoryColors is reused across all rebuilds without recreation
+Both the pie chart sections and the legend use the same static constant
+
+**Benefits:**
+Reduced memory allocations: avoids creating a new list on every rebuild
+Improved performance: eliminates unnecessary object creation during widget rebuilds
+Better garbage collection: fewer temporary objects for the GC to handle
+Cleaner code: constants are defined at the class level where they belong
+Faster rendering: pie chart builds faster since color lookup is from a pre-allocated constant
+
+The profiling analysis made can be seen in this wiki page . 
+
+
 
 ## Nicolas Coca
 
