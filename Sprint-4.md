@@ -94,14 +94,14 @@ We followed a "Measure-Optimize-Verify" approach:
 
 - Verification: Re-profiling to quantify the improvements.
 
-## Collection Processing Optimization (Lazy Evaluation)
+### Collection Processing Optimization (Lazy Evaluation)
 Problem: The ReportsViewModel processes transaction lists combining Cloud and Local data. Using standard Iterable operations (filter, map) creates a new temporary list in memory for each step, causing "Memory Churn".
 
 Implementation: We migrated to Kotlin Sequences (asSequence()).
 
 Benefit: Sequences evaluate operations lazily (element by element) avoiding intermediate collection allocation. This reduces the frequency of Garbage Collection events during tab switching.
 
-## Code Snippet:
+### Code Snippet:
 
 Kotlin
 
