@@ -287,10 +287,10 @@ Background sync removes goal from Firebase (when online)
 ![Delete](https://github.com/MovilesG13/Wiki/raw/83e12750fa5f208adbd8d15e14f8edb1639b5f8f/ImagenesKotlin/del.png)
 
 "For the Delete Goals feature, we implemented all four strategies:"
-Multi-threading: "We use Kotlin coroutines with Dispatchers.IO to execute the delete operation on a background thread, ensuring the UI remains responsive at 60fps."
-Local Storage: "The delete operation first removes the goal from our Room database using a @Query annotation. This ensures data persistence and offline capability."
-Caching: "After deletion, we immediately invalidate and refresh our in-memory cache stored in the ViewModel's uiState, recalculating totals and updating the UI reactively."
-Connectivity: "We follow an offline-first strategy - the goal is deleted locally immediately, then we attempt to sync with Firebase. If the user is offline, the deletion persists locally and will sync automatically when connectivity is restored through our observeNetworkStatus() mechanism."
+- Multi-threading: "We use Kotlin coroutines with Dispatchers.IO to execute the delete operation on a background thread, ensuring the UI remains responsive at 60fps."
+- Local Storage: "The delete operation first removes the goal from our Room database using a @Query annotation. This ensures data persistence and offline capability."
+- Caching: "After deletion, we immediately invalidate and refresh our in-memory cache stored in the ViewModel's uiState, recalculating totals and updating the UI reactively."
+- Connectivity: "We follow an offline-first strategy - the goal is deleted locally immediately, then we attempt to sync with Firebase. If the user is offline, the deletion persists locally and will sync automatically when connectivity is restored through our observeNetworkStatus() mechanism."
 ### 5. Views Implementation 
 New Views for Sprint 4
 1. Goals Detail Screen (Enhanced)
