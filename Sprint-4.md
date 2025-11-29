@@ -59,7 +59,7 @@ By addressing these business questions and implementing the features that suppor
 
 ## Sebastian Ramirez
 
-## Functionalities Delivered
+### Functionalities Delivered
 
 **Features implemented in Sprint 4**
 
@@ -79,6 +79,60 @@ By addressing these business questions and implementing the features that suppor
 3.  **Offline-First & Connectivity:**
     * Full offline support for the Reports screen.
     * Connectivity Observer integration to detect network changes in real-time.
+
+Aquí tienes el apartado completo y formateado profesionalmente. Solo tienes que copiar, pegar y colocar las imágenes donde te indico con los marcadores [IMAGEN AQUÍ].
+
+### Performance Micro-Optimizations
+
+To ensure the application runs smoothly on lower-end devices and conserves battery life, we implemented specific micro-optimizations targeting CPU cycles and Memory allocation.
+
+**Methodology**
+
+We followed a "Measure-Optimize-Verify" approach:
+
+- Baseline Measurement: Profiling the app under stress conditions to identify bottlenecks.
+
+- Implementation: Applying targeted code changes to reduce object allocation.
+
+- Verification: Re-profiling to quantify the improvements.
+
+## Collection Processing Optimization (Lazy Evaluation)
+Problem: The ReportsViewModel processes transaction lists combining Cloud and Local data. Using standard Iterable operations (filter, map) creates a new temporary list in memory for each step, causing "Memory Churn".
+
+Implementation: We migrated to Kotlin Sequences (asSequence()).
+
+Benefit: Sequences evaluate operations lazily (element by element) avoiding intermediate collection allocation. This reduces the frequency of Garbage Collection events during tab switching.
+
+## Code Snippet:
+
+Kotlin
+
+// Before (Inefficient)
+val pendingInMonth = pendingExpenses.filter { ... }
+
+// After (Optimized)
+val pendingInMonth = pendingExpenses.asSequence().filter { ... }.toList()
+
+### Profiling Results (Evidence)
+To validate these strategies, we conducted a stress test rapidly switching between Categories and Trends tabs (15 interactions).
+
+**Baseline (Before Optimization)**
+
+Memory Usage: Peaked at 143.3 MB.
+
+Analysis: High fragmentation in the "Others" category (102 MB) due to temporary objects.
+
+<img width="1799" height="813" alt="Screenshot 2025-11-28 225543" src="https://github.com/user-attachments/assets/95deb54d-936a-4c5a-9873-a4c6a975c0e0" />
+
+
+**Optimized (After Implementation)**
+
+Memory Usage: Dropped to 115.2 MB.
+
+Analysis: A ~20% reduction in total memory consumption (saving approx. 28 MB). The memory graph is flatter, proving that asSequence() successfully prevented the allocation of unnecessary intermediate objects.
+
+<img width="1802" height="813" alt="Screenshot 2025-11-28 230736" src="https://github.com/user-attachments/assets/dc261d2c-0cd8-4dd1-a380-1d4054ef788b" />
+
 
 ### Business Questions
 * **Which app features are underused by users?**
