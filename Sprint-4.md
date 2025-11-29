@@ -205,3 +205,5 @@ View State Caching: The Line Chart and Insights data are retained in the TrendsU
 ## Ali Cifci
 
 ## Ethics Video
+
+https://youtu.be/quKLpmLuP9I
