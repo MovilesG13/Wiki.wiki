@@ -224,7 +224,7 @@ Core Value Drivers
 - Sub-second load times with caching strategies
 - Smooth 60fps interactions
 - Business Value: Fast apps have 25% lower churn rates
-Revenue Model
+#Revenue Model
 Freemium Strategy:
 - Free Tier: Basic expense tracking, 3 goals maximum, local storage
 - Premium ($4.99/month):
