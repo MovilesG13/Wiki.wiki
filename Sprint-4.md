@@ -273,7 +273,7 @@ Performance Improvement:
 80% reduction in memory allocations
 93% reduction in frame drops
 Smooth 60fps maintained during fast scrolling
-4. New Features Implementation
+### 4. New Features Implementation
 Feature: Delete Goals
 Sprint: Sprint 4 (New Feature) Developer: [Your Name] Complexity: Medium
 Feature Description
@@ -291,7 +291,7 @@ Multi-threading: "We use Kotlin coroutines with Dispatchers.IO to execute the de
 Local Storage: "The delete operation first removes the goal from our Room database using a @Query annotation. This ensures data persistence and offline capability."
 Caching: "After deletion, we immediately invalidate and refresh our in-memory cache stored in the ViewModel's uiState, recalculating totals and updating the UI reactively."
 Connectivity: "We follow an offline-first strategy - the goal is deleted locally immediately, then we attempt to sync with Firebase. If the user is offline, the deletion persists locally and will sync automatically when connectivity is restored through our observeNetworkStatus() mechanism."
-5. Views Implementation 
+### 5. Views Implementation 
 New Views for Sprint 4
 1. Goals Detail Screen (Enhanced)
 Header with progress card (blue gradient)
@@ -300,32 +300,9 @@ LazyColumn with goal cards
 Delete confirmation dialog
 Offline indicator banner
 Sync status indicator
-6. Business Questions Implementation [20 points]
+### 6. Business Questions Implementation 
 BQ1: "How close is the user to reaching their saving goal?" (Type 2)
-Sprint: Sprint 4 Developer: [Your Name]
-Technical Implementation
-Data Source:
-kotlin
-// GoalsViewModel.kt
-data class SavingGoal(
-    val id: String,
-    val title: String,
-    val target: Float,
-    val saved: Float,
-    val progress: Float get() = if (target > 0) (saved / target).coerceIn(0f, 1f) else 0f,
-    val missing: Float get() = (target - saved).coerceAtLeast(0f)
-)
-Query Implementation:
-kotlin
-// Analytics query example
-fun getUsersNearGoalCompletion(threshold: Float = 0.9f): List<UserGoalProgress> {
-    return goalDao.getAllGoals()
-        .filter { goal -> 
-            val progress = goal.currentAmount / goal.targetAmount
-            progress >= threshold
-        }
-        .map { UserGoalProgress(it.userId, it.title, progress) }
-}
+
 User-Facing Features
 Visual Progress Bar
 Shows completion percentage (0-100%)
