@@ -253,7 +253,7 @@ Optimization 1: Lazy Loading Implementation
 Problem Identified
 Before Optimization: The Goals screen loaded all goal items into memory simultaneously, causing excessive memory allocations and poor scroll performance.
 Profiler Evidence (BEFORE):
-Imagen 
+[Imagen ](https://github.com/MovilesG13/Wiki/blob/dd541ad4c03dc7d3a9f6526f2d82080786eb4bd4/ImagenesKotlin/antes.png)
 
 
 Technical Justification
@@ -263,7 +263,7 @@ Key Parameter: Stable keys (it.id) enable efficient recomposition tracking
 Memory Pooling: Jetpack Compose automatically pools recycled items
 Results
 Profiler Evidence (AFTER):
-Imagen
+[Imagen](https://github.com/MovilesG13/Wiki/blob/dd541ad4c03dc7d3a9f6526f2d82080786eb4bd4/ImagenesKotlin/despues.png)
 
 Key Metrics After:
 Memory allocation: 3MB for 20 goals
