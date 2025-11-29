@@ -66,9 +66,8 @@ By addressing these business questions and implementing the features that suppor
 1.  **User Profile & Preferences:**
     * Profile view to edit basic information.
     * User can set a preferred display name.
-    * User can change the currency symbol.
     * **Theme Management:** Implementation of Night/Light mode.
-    * **Persistence:** Storage of user preferences using **Jetpack DataStore** (Kotlin) and basic info in **Room**.
+    * **Persistence:** Storage of user preferences using **Jetpack DataStore** (Kotlin)
 
 2.  **Advanced Reports Module:**
     * **Tab Layout Navigation:** Separation of financial data into "Categories" and "Trends".
@@ -144,37 +143,64 @@ This feature is implemented using **Firebase Analytics**. We integrate analytic 
 * By comparing the traffic volume between the default view (Categories) and the new feature (Trends), we can determine the adoption rate.
 
 ### Eventual Connectivity Strategies
+*Strategy:* Offline-first architecture with specialized behaviors per module.
 
-* **Strategy:** Offline-first architecture for User Profile and Reports.
-* **Profile Consistency:** Profile configurations are stored in **Local Storage**. If the user changes their info while offline, it is saved locally immediately and synced when the connection is restored.
-* **Reports Hybrid Sync:**
-    * **Offline:** The app displays data from the local Room database (Pending + Cached Synced transactions).
-    * **Online:** When connectivity is restored, the `ReportsViewModel` automatically fetches fresh data from Firebase Cloud Functions and merges it with local pending transactions to update the charts without manual refreshing.
-* **User Feedback:** A temporary red banner appears to notify the user of offline activity, ensuring transparency regarding data currency.
+**Profile Management Strategy:**
+
+- Critical Data (Name/Currency): Follows a "Restricted Access" pattern. To prevent data consistency conflicts with the backend, editing these specific fields is disabled (enabled = false) when the device is offline.
+
+- UI Preferences (Theme): Follows an "Optimistic Local" pattern. Theme changes (Night/Light mode) are applied instantly and persisted locally via DataStore regardless of network status, ensuring immediate user feedback.
+
+**Reports Hybrid Sync:**
+
+- Offline: The app displays data from the local Room database (Pending + Cached Synced transactions).
+
+- Online: When connectivity is restored, the ReportsViewModel automatically fetches fresh data from Firebase Cloud Functions and merges it with local pending transactions to update the charts without manual refreshing.
+
+- User Feedback: A temporary red banner appears to notify the user of offline activity, ensuring transparency regarding data currency.
 
 ### Local Storage Strategies
+**Room Database:**
 
-1.  **Room Database:**
-    * Used to store the `PendingTransactions` queue and cache the `SyncedTransactions` history.
-    * Acts as the single source of truth for the offline mode in the Reports screen.
-2.  **Jetpack DataStore (Preferences):**
-    * Used to store lightweight user preferences such as **Theme Choice** (Dark/Light) and **Currency**, replacing the older SharedPreferences for a more asynchronous and type-safe approach.
+- Reserved for complex, structured data: Transactions (Pending & Synced) and Budgeting Goals.
+
+- Acts as the single source of truth for the offline mode in Home and Reports screens.
+
+**Jetpack DataStore (Preferences):**
+
+- Used to store lightweight key-value pairs: Theme Choice, Currency (USD/COP), and User Display Name.
+
+- Benefit: Acts as a high-performance cache, allowing the HomeViewModel to display the personalized user greeting immediately upon launch without waiting for a database query.
 
 ### Multi-threading Strategies
+**Parallel Data Fetching (Tendency Screen):**
 
-* **Parallel Data Fetching (Tendency Screen):**
-    * The Tendency feature utilizes **Kotlin Coroutines with `async/await`** to perform parallel network requests.
-    * **Process:** The `ReportsViewModel` triggers **6 simultaneous calls** to the backend—one for each of the last 6 months—inside `Dispatchers.IO`.
-    * **Benefit:** This "Scatter-Gather" pattern significantly reduces loading time compared to sequential fetching, providing a smooth user experience even when processing heavy historical data.
-* **Background Calculation:** Complex aggregations (merging Offline Room data + Online Firebase data) are offloaded to `Dispatchers.Default` to prevent UI freezing (ANR).
+The Tendency feature utilizes Kotlin Coroutines with async/await to perform parallel network requests.
+
+- Process: The ReportsViewModel triggers 6 simultaneous calls to the backend—one for each of the last 6 months—inside Dispatchers.IO.
+
+- Benefit: This "Scatter-Gather" pattern significantly reduces loading time compared to sequential fetching.
+
+**Reactive Flow Combination (Home Screen):**
+
+We utilize Flow.combine within the viewModelScope to merge independent data streams: Transaction History (from Room) and User Profile Settings (from DataStore).
+
+- Benefit: This ensures that if the user updates their Name or Currency in the Profile screen, the Home screen recalculates balances and updates the UI instantly and asynchronously without requiring a full screen refresh.
+
+- Background Calculation: Complex aggregations (merging Offline Room data + Online Firebase data) are offloaded to Dispatchers.Default to prevent UI freezing (ANR).
 
 ### Caching Strategies
 
-* **Hybrid Data Merging (Read-Through):**
-    The app implements a robust merging strategy. When displaying reports:
-    1.  It instantly loads available data from the Local Database.
-    2.  It fetches fresh data from the Cloud (if online).
-    3.  It intelligently **merges both sources** (Cloud History + Local Pending) to display the most up-to-date financial snapshot.
-* **View State Caching:** The Line Chart and Insights data are retained in the `TrendsUiState`. This ensures that data persists during configuration changes (like switching tabs or screen rotation) without triggering unnecessary network calls.
+**Hybrid Data Merging (Read-Through):** The app implements a robust merging strategy. When displaying reports:
+
+- It instantly loads available data from the Local Database.
+
+- It fetches fresh data from the Cloud (if online).
+
+- It intelligently merges both sources (Cloud History + Local Pending) to display the most up-to-date financial snapshot.
+
+Preference State Caching: The MainViewModel exposes User Preferences as StateFlows (Hot Flows). This keeps the current Theme and User Name in memory, preventing repeated disk reads on every UI recomposition and ensuring smooth theme transitions.
+
+View State Caching: The Line Chart and Insights data are retained in the TrendsUiState. This ensures that data persists during configuration changes (like switching tabs or screen rotation) without triggering unnecessary network calls.
 
 ## Ali Cifci
