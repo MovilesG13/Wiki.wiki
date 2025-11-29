@@ -253,7 +253,7 @@ Optimization 1: Lazy Loading Implementation
 Problem Identified
 Before Optimization: The Goals screen loaded all goal items into memory simultaneously, causing excessive memory allocations and poor scroll performance.
 Profiler Evidence (BEFORE):
-[Imagen ](https://github.com/MovilesG13/Wiki/blob/dd541ad4c03dc7d3a9f6526f2d82080786eb4bd4/ImagenesKotlin/antes.png)
+![Profiler Before](https://github.com/MovilesG13/Wiki/raw/dd541ad4c03dc7d3a9f6526f2d82080786eb4bd4/ImagenesKotlin/antes.png)
 
 
 Technical Justification
