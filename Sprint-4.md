@@ -275,16 +275,16 @@ Performance Improvement:
 Smooth 60fps maintained during fast scrolling
 ### 4. New Features Implementation
 Feature: Delete Goals
-Sprint: Sprint 4 (New Feature) Developer: [Your Name] Complexity: Medium
+
 Feature Description
 Users can delete unwanted savings goals with a confirmation dialog. The deletion follows an offline-first strategy with eventual consistency.
 User Flow
 User navigates to "My Goals" tab
 Clicks delete icon (🗑️) on any goal card
-Confirmation dialog appears: "Are you sure you want to delete '[Goal Title]'?"
+Confirmation dialog appears: "Are you sure you want to delete ?"
 User confirms → Goal deleted immediately from local DB
 Background sync removes goal from Firebase (when online)
-Imagen
+![Delete](https://github.com/MovilesG13/Wiki/raw/83e12750fa5f208adbd8d15e14f8edb1639b5f8f/ImagenesKotlin/del.png)
 
 "For the Delete Goals feature, we implemented all four strategies:"
 Multi-threading: "We use Kotlin coroutines with Dispatchers.IO to execute the delete operation on a background thread, ensuring the UI remains responsive at 60fps."
@@ -300,6 +300,8 @@ LazyColumn with goal cards
 Delete confirmation dialog
 Offline indicator banner
 Sync status indicator
+![Goals Screen View](https://github.com/MovilesG13/Wiki/raw/20abf6ce2868f96408c71c064d05a85d032258fd/ImagenesKotlin/vista.png)
+
 ### 6. Business Questions Implementation 
 BQ1: "How close is the user to reaching their saving goal?" (Type 2)
 
@@ -319,7 +321,7 @@ Helps users understand remaining effort
 Estimated Time
 Based on monthly contributions
 Example: "Est. 6 months"
-
+![Progress Bar Visualization](https://github.com/MovilesG13/Wiki/raw/3f2f59d8af68aacecffad770f0d54eaf102fb8d4/ImagenesKotlin/progres_bar.png)
 
 ## Ethics Video
 
