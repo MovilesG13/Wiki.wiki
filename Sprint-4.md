@@ -80,8 +80,6 @@ By addressing these business questions and implementing the features that suppor
     * Full offline support for the Reports screen.
     * Connectivity Observer integration to detect network changes in real-time.
 
-Aquí tienes el apartado completo y formateado profesionalmente. Solo tienes que copiar, pegar y colocar las imágenes donde te indico con los marcadores [IMAGEN AQUÍ].
-
 ### Performance Micro-Optimizations
 
 To ensure the application runs smoothly on lower-end devices and conserves battery life, we implemented specific micro-optimizations targeting CPU cycles and Memory allocation.
