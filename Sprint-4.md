@@ -203,3 +203,5 @@ Preference State Caching: The MainViewModel exposes User Preferences as StateFlo
 View State Caching: The Line Chart and Insights data are retained in the TrendsUiState. This ensures that data persists during configuration changes (like switching tabs or screen rotation) without triggering unnecessary network calls.
 
 ## Ali Cifci
+
+## Ethics Video
