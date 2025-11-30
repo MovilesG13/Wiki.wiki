@@ -169,13 +169,13 @@ Better garbage collection: fewer temporary objects for the GC to handle
 Cleaner code: constants are defined at the class level where they belong
 Faster rendering: pie chart builds faster since color lookup is from a pre-allocated constant
 
-The profiling analysis made can be seen in this wiki page . 
+The profiling analysis made can be seen in this wiki page . [Profiling results ](https://github.com/MovilesG13/Wiki/wiki/Profiling-Results-Amalia)
 
 
 
-## Nicolas Coca
+## **Nicolas Coca**
 
-## Sebastian Ramirez
+## **Sebastian Ramirez**
 
 ### Functionalities Delivered
 
@@ -320,7 +320,7 @@ Preference State Caching: The MainViewModel exposes User Preferences as StateFlo
 
 View State Caching: The Line Chart and Insights data are retained in the TrendsUiState. This ensures that data persists during configuration changes (like switching tabs or screen rotation) without triggering unnecessary network calls.
 
-## Ali Cifci
+## **Ali Cifci**
 
 ### 2. Value Proposition 
 
