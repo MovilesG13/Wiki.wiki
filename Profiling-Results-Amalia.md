@@ -1,7 +1,8 @@
 To evaluate the performance of the application under realistic conditions, the profiling process was conducted using Flutter DevTools on a macOS environment, running the app directly on a physical iphone device. This setup allowed for more accurate insight into real-world behavior—such as frame rendering, CPU usage, memory allocation, and potential performance bottlenecks—since physical devices provide far more reliable metrics than emulators or simulators. DevTools was used to capture CPU traces, frame timings, memory snapshots, and runtime events in order to understand how the application performs during typical user interactions.
 
+## **Performance Analysis of the Notes screen (Camera and Receipt-Capture Feature)** 
 
-## **Before Optimizations**
+### **Before Optimizations**
 
 Performance Analysis of the Notes screen (Camera and Receipt-Capture Feature) 
 Profiling the application revealed that the feature responsible for taking photos of receipts and displaying them inside the notes screen was one of the most problematic components in terms of performance. When analyzing memory, CPU usage, and frame rendering through Flutter DevTools—running in profile mode on a physical device—several indicators consistently pointed to this functionality as a source of inefficiency and jank.
@@ -51,3 +52,9 @@ The CPU profiling chart shows noticeably fewer long-running tasks and less rende
 ![](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/memoria2.png)
 
 The memory timeline also appears more stable. Although expected allocations still occur when images are captured, the absence of large peaks suggests that the improved flow prevents unnecessary retention of image data. The decision to compute the timestamp only once further reduces repeated allocations and micro-overhead related to metadata generation.
+
+
+## **Performance Issues in the Reports Pie Chart**
+
+The profiling results also revealed a brief but noticeable performance cost when opening the Reports screen, specifically related to the generation of the pie chart used to display the distribution of categories. Every time the user navigated to this screen, the chart widget recreated all of its visual components—including colors, layout structures, and PieChartSectionData objects—from scratch. The Memory tab shows repeated allocations for chart-related classes (such as BarChartData, PieChartSectionData, and Matrix4), which reflects the high reconstruction cost of the widget tree during initialization. In the frame timeline, this manifests as a small jank spike exactly when the Reports view is built. This behavior is expected, since the entire chart must be computed and rendered at once, but it still represents a localized performance hotspot within the app.
+
