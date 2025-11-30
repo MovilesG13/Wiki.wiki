@@ -447,3 +447,7 @@ Example: "Est. 6 months"
 ## Ethics Video
 
 https://youtu.be/tZ2m6pE85s0
+
+IPA file. Flutter ipa desarrollamos la aplicación en flutter pero fue probada únicamente en iPhone entonces se sube este archivo.
+[IPA](https://github.com/MovilesG13/Wiki/tree/main/archivoFlutter/nuevo)
+
