@@ -56,5 +56,12 @@ The memory timeline also appears more stable. Although expected allocations stil
 
 ## **Performance Issues in the Reports Pie Chart**
 
-The profiling results also revealed a brief but noticeable performance cost when opening the Reports screen, specifically related to the generation of the pie chart used to display the distribution of categories. Every time the user navigated to this screen, the chart widget recreated all of its visual components—including colors, layout structures, and PieChartSectionData objects—from scratch. The Memory tab shows repeated allocations for chart-related classes (such as BarChartData, PieChartSectionData, and Matrix4), which reflects the high reconstruction cost of the widget tree during initialization. In the frame timeline, this manifests as a small jank spike exactly when the Reports view is built. This behavior is expected, since the entire chart must be computed and rendered at once, but it still represents a localized performance hotspot within the app.
+The profiling results also revealed a brief but noticeable performance cost when opening the Reports screen, specifically related to the generation of the pie chart used to display the distribution of categories. Every time the user navigated to this screen, the chart widget recreated all of its visual components—including colors, layout structures, and PieChartSectionData objects—from scratch. The Memory tab shows repeated allocations for chart-related classes (such as BarChartData, PieChartSectionData, and Matrix4), which reflects the high reconstruction cost of the widget tree during initialization. In the frame timeline, this manifests as a small jank spike exactly when the Reports view is built. This behavior is expected, since the entire chart must be computed and rendered at once, but it still represents a localized performance hotspot within the app. The memory image shows that when the graph was opens and processed all the elements had to be created, we created 16 different color which explain the spikes use.
 
+![](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/jank6.png)
+![](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/barras.png)
+![](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/memoria4.png)
+
+After optimization the memory graph showed the most changes. The spikes disappeared on the most part since the colors were initialized outside the build method. The banks in the processing analysis lowered and only appeared when first created but on a lower lever. I believe this is a normal behavior since the screen in changing completely. 
+
+![](https://github.com/MovilesG13/Wiki/blob/main/ImagenesFlutter/memoria3.png)
