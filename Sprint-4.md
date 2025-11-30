@@ -51,7 +51,7 @@ Helps refine the product roadmap based on market gaps.
 ### **Integrated Justification**
 By addressing these business questions and implementing the features that support them—offline queues, SQFlite storage, Firebase synchronization, caching, isolates for smart analytics, photo notes, personalized preferences, and real-time streams—the app delivers high value to users while generating actionable product intelligence. The combination of data collection, user insights, and a flexible revenue model allows the app to scale sustainably while offering a meaningful, personalized financial-management experience.
 
-# PORFAVOR NO BORREN LO QUE NO ESTE EN LA SECCION DE SU NOMBRE 
+
 
 ## Amalia Carbonell 
 ### Implemented features 
@@ -174,6 +174,9 @@ The profiling analysis made can be seen in this wiki page . [Profiling results ]
 
 
 ## **Nicolas Coca**
+
+My analysis is explained [here](https://github.com/MovilesG13/Wiki/wiki/Profiling-Nicolas). 
+
 
 ## **Sebastian Ramirez**
 
